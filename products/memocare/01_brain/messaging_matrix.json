@@ -1,0 +1,68 @@
+{
+  "product_slug": "memocare",
+  "angles": [
+    {
+      "id": "angle_caregiver_first_setup",
+      "persona": "Buyer",
+      "pain": "Older parents struggle to install and configure complex reminder apps from scratch.",
+      "competitor_failure": "Standard apps expect the senior to type schedules, grant hidden permissions, and troubleshoot broken custom-scheme links.",
+      "proof": "Caregiver-First Setup Wizard lets adult children draft reminders from the prescription on their own phone and share one tappable HTTPS WhatsApp/SMS link with automatic Play Install Referrer handoff.",
+      "screenshot_file": "02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
+      "cta": "Set up for your parent on Google Play"
+    },
+    {
+      "id": "angle_spoken_lockscreen_alarm",
+      "persona": "End-User",
+      "pain": "Tiny silent notification banners get missed when the phone is locked or across the room.",
+      "competitor_failure": "Generic alarm and pill apps fire a small status-bar ping that Android battery savers delay or hide.",
+      "proof": "Full-screen high-contrast takeover wakes the lock screen, speaks the reminder aloud clearly, and verifies reliability upfront with a 5-Second Test Alert.",
+      "screenshot_file": "04_patient_routines_and_alert/05_alert_takeover__active_spoken_alarm__dark_md.png",
+      "cta": "Try spoken lock-screen alarms free"
+    },
+    {
+      "id": "angle_6h_offline_honesty",
+      "persona": "Buyer",
+      "pain": "Caregivers worry when a parent's phone loses internet or battery, and apps falsely show 'All good'.",
+      "competitor_failure": "Other apps display 100% or 'All caught up' when no sync arrives, creating dangerous false confidence.",
+      "proof": "Quiet 2-hour patient heartbeat + proactive 6-hour offline-parent alert banner and Last Synced timestamp—never shows 100% when unsynced.",
+      "screenshot_file": "06_caregiver_mode/02_caregiver_overview__offline_6h_warning__light_md.png",
+      "cta": "Get honest Care Circle peace of mind"
+    },
+    {
+      "id": "angle_meal_shift_and_chains",
+      "persona": "Both",
+      "pain": "Meals and wake-up times shift daily, and taking Step 2 after skipping Step 1 can be unsafe.",
+      "competitor_failure": "Rigid clock alarms ring before breakfast is ready and keep firing follow-ups even when the first step was skipped.",
+      "proof": "'Just Happened?' shifts meal-anchored reminders in one tap, and chained routines auto-pause follow-ups on a skip with a safety confirmation before Run Anyway.",
+      "screenshot_file": "03_patient_today/07_today__just_happened_expanded__light_md.png",
+      "cta": "Build safer meal-anchored routines"
+    },
+    {
+      "id": "angle_consent_and_dignity",
+      "persona": "Both",
+      "pain": "Parents resist 'tracking' apps that feel invasive, while families still want to stay informed.",
+      "competitor_failure": "Monitoring apps treat seniors like passive subjects with unclear data sharing.",
+      "proof": "Consent-First Care Circle shows the exact 3 things shared (and confirms texts, photos, and other apps stay private) before the parent taps Approve.",
+      "screenshot_file": "02_family_pairing/06_patient_invite_approval__consent_and_drafts__light_md.png",
+      "cta": "Connect with consent, not surveillance"
+    },
+    {
+      "id": "angle_free_doctor_pdf_and_ethical_pricing",
+      "persona": "Both",
+      "pain": "Families scramble before doctor visits to remember what was taken or skipped, and fear paywalls stopping alarms.",
+      "competitor_failure": "Competitors lock PDF exports behind paywalls, flood seniors with ads, or disable features when trials end.",
+      "proof": "Patients never pay (100% free forever, alarms never stop), Doctor Visit PDFs are free for everyone, and caregivers get a 30-day trial plus free view-only access afterward.",
+      "screenshot_file": "06_caregiver_mode/08_caregiver_log_settings__free_pdf_and_more__light_md.png",
+      "cta": "Export free Doctor PDFs on Android"
+    },
+    {
+      "id": "angle_accessibility_hc_xl",
+      "persona": "End-User",
+      "pain": "Small fonts and low-contrast buttons make standard health apps unusable for low-vision seniors.",
+      "competitor_failure": "Apps truncate text or wrap buttons awkwardly when Android font scale is increased.",
+      "proof": "Dedicated High Contrast + Extra Large mode with single-line button protection, Warm Light/Warm Night themes, and Slow & Clear Voice.",
+      "screenshot_file": "07_pricing_system_and_themes/06_today__active_spotlight__hc_xl.png",
+      "cta": "Download MemoCare free for Android"
+    }
+  ]
+}

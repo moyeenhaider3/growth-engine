@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "MemoCare",
+    "primary_teal": "#155E63",
+    "accent_green": "#357A54",
+    "warm_amber": "#C46835",
+    "warm_bg": "#FAF6F0"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "tag": "FLEXIBLE ROUTINES",
+      "headline": "Late breakfast? Shift reminders in one tap",
+      "body": "Fixed 8 AM alarms fail when real mornings shift.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/07_today__just_happened_expanded__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 2,
+      "tag": "PRESCRIPTION SAFE",
+      "headline": "Templates never guess drug names",
+      "body": "Enter exact details from your prescription before saving.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/04_patient_routines_and_alert/02_routines__safe_templates__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 3,
+      "tag": "LINKED CHAINS",
+      "headline": "Chain Step 2 after Step 1",
+      "body": "The next countdown starts only after Step 1 is done.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/04_patient_routines_and_alert/07_manual_setup__step2_when_and_chain__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 4,
+      "tag": "SAFETY FIRST",
+      "headline": "Skip Step 1, Step 2 pauses automatically",
+      "body": "Follow-up steps never ring blindly when a prerequisite is skipped.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/09_today__paused_chain_after_skip__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 5,
+      "tag": "CLEAR CHOICE",
+      "headline": "Explicit safety check before running anyway",
+      "body": "A calm warning explains why the step was paused.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/06_run_anyway__safety_warning_dialog__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 6,
+      "tag": "REMOTE SUPPORT",
+      "headline": "Adjust meal times from your phone",
+      "body": "Patients never pay, 100% ad-free. Get MemoCare on Google Play.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/07_caregiver_routines__remote_chains_and_meals__light_md.png",
+      "footer": "Download on Google Play"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "product_slug": "memocare",
+  "sprint_name": "MemoCare 14-Day Multi-Platform Launch Sprint",
+  "start_date": "2026-12-16",
+  "end_date": "2026-12-29",
+  "postiz_mode": "MANUAL_UPLOAD",
+  "reused_assets": {
+    "videos_9_16": [
+      "vid_01_whatsapp_setup",
+      "vid_02_spoken_alarm",
+      "vid_03_6h_offline_honesty",
+      "vid_04_meal_shift_and_chains"
+    ],
+    "carousels_6_slide_png": [
+      "car_01_caregiver_first",
+      "car_02_free_for_parents",
+      "car_03_linked_chains_safety",
+      "car_04_doctor_pdf_and_themes"
+    ]
+  },
+  "items": [
+    {
+      "content_id": "mc_d01_yt_01",
+      "asset_id": "vid_01_whatsapp_setup",
+      "platform": "youtube",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "youtube_short",
+      "scheduled_at": "2026-12-16T14:00:00Z",
+      "title": "Set Up Your Parent's Pill Reminders From Your Own Phone (WhatsApp Link)",
+      "hook": "Stop trying to talk your parents through app settings over the phone.",
+      "caption": "Draft their daily routine from their prescription on your phone, send one WhatsApp link, and let them tap Approve. Patients never pay, and MemoCare is 100% ad-free.\n\nDownload MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=youtube&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d01_yt_01\n\n#Caregiving #MedicationReminder #ElderlyCare #NRI #AndroidApps",
+      "screenshot_paths": [
+        "02_family_pairing/01_caregiver_wizard__step1_draft_reminders__light_md.png",
+        "02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
+        "02_family_pairing/06_patient_invite_approval__consent_and_drafts__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=youtube&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d01_yt_01",
+      "cta": "Download MemoCare free for your parent on Google Play"
+    },
+    {
+      "content_id": "mc_d01_li_01",
+      "asset_id": "car_01_caregiver_first",
+      "platform": "linkedin",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "post_as_images_carousel",
+      "scheduled_at": "2026-12-16T16:30:00Z",
+      "title": "Why We Built Caregiver-First Setup Instead of Another Senior Onboarding Form",
+      "hook": "Most medication apps fail on Day 1—before the first alarm ever rings.",
+      "caption": "When you live in another city or country, asking an aging parent to install an app, create an account, and type out a 5-step schedule over a phone call rarely works.\n\nIn MemoCare, the adult child drafts the schedule on their own Android phone first and sends one tappable HTTPS WhatsApp link. The parent sees a plain-English consent screen—showing exactly what is shared and confirming texts and photos stay private—and taps Approve.\n\nPatients never pay. 100% ad-free.\n\nTry MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=linkedin&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d01_li_01",
+      "screenshot_paths": [
+        "02_family_pairing/01_caregiver_wizard__step1_draft_reminders__light_md.png",
+        "02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
+        "02_family_pairing/06_patient_invite_approval__consent_and_drafts__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=linkedin&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d01_li_01",
+      "cta": "Test Caregiver-First Setup on Android"
+    },
+    {
+      "content_id": "mc_d02_ig_01",
+      "asset_id": "car_01_caregiver_first",
+      "platform": "instagram",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "carousel",
+      "scheduled_at": "2026-12-17T13:30:00Z",
+      "title": "How to Set Up Mom's Daily Reminders Without Touching Her Phone",
+      "hook": "Tired of asking 'Did you take your morning tablet?' on WhatsApp every day?",
+      "caption": "Swipe to see how Caregiver-First Setup works in 60 seconds: draft from their prescription on your phone, send 1 WhatsApp link, and let them tap Approve. Save this post for the next time you help your parents organize their routine.\n\nLink in bio to get MemoCare on Google Play (100% free for parents, zero ads).",
+      "screenshot_paths": [
+        "02_family_pairing/01_caregiver_wizard__step1_draft_reminders__light_md.png",
+        "02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
+        "02_family_pairing/06_patient_invite_approval__consent_and_drafts__light_md.png",
+        "03_patient_today/01_today__active_spotlight_and_chain__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=instagram&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d02_ig_01",
+      "cta": "Save this for your family & grab the link in bio"
+    },
+    {
+      "content_id": "mc_d03_fb_01",
+      "asset_id": "vid_03_6h_offline_honesty",
+      "platform": "facebook",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "reel",
+      "scheduled_at": "2026-12-18T14:00:00Z",
+      "title": "Why '100% All Good' Can Be Misleading When a Parent's Phone Is Offline",
+      "hook": "What happens if your parent's phone loses Wi-Fi or battery? Most apps still say 'All good.'",
+      "caption": "MemoCare never shows 100% when your parent's phone hasn't synced. You see a clear Last Synced timestamp and get a proactive alert if their phone goes offline for 6+ hours.\n\nInstall MemoCare free for your parent on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=facebook&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d03_fb_01",
+      "screenshot_paths": [
+        "06_caregiver_mode/01_caregiver_overview__synced_healthy__light_md.png",
+        "06_caregiver_mode/02_caregiver_overview__offline_6h_warning__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=facebook&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d03_fb_01",
+      "cta": "Download MemoCare on Google Play"
+    },
+    {
+      "content_id": "mc_d04_ig_02",
+      "asset_id": "vid_02_spoken_alarm",
+      "platform": "instagram",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "reel",
+      "scheduled_at": "2026-12-19T14:30:00Z",
+      "title": "Tiny Notification Banners Are Easy to Miss. Full-Screen Spoken Alarms Aren't.",
+      "hook": "If your parent misses tiny notification pings, watch this 5-second test.",
+      "caption": "MemoCare wakes the lock screen with large buttons and reads the reminder aloud—with an optional Slow & Clear Voice. Plus a 5-Second Test Alert so you know it actually rings before you rely on it.\n\n100% free for patients, 100% ad-free. Link in bio.",
+      "screenshot_paths": [
+        "04_patient_routines_and_alert/05_alert_takeover__active_spoken_alarm__dark_md.png",
+        "04_patient_routines_and_alert/06_alert_takeover__test_alert_preview__dark_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=instagram&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d04_ig_02",
+      "cta": "Share with a sibling caring for aging parents"
+    },
+    {
+      "content_id": "mc_d05_yt_02",
+      "asset_id": "vid_02_spoken_alarm",
+      "platform": "youtube",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "youtube_short",
+      "scheduled_at": "2026-12-20T15:00:00Z",
+      "title": "Why Android Pill Alarms Fail Silently—And Our 5-Second Test Fix",
+      "hook": "A silent medication alarm is worse than no alarm at all.",
+      "caption": "MemoCare guides you through Android alarm permissions in plain English, runs a 5-Second Test Alert, and uses full-screen spoken lock-screen alarms. Patients never pay.\n\nGet MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=youtube&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d05_yt_02\n\n#PillReminder #SeniorCare #AndroidTips #MemoCare",
+      "screenshot_paths": [
+        "01_onboarding_and_auth/05_guided_permissions__checklist_and_test_alert__light_md.png",
+        "04_patient_routines_and_alert/05_alert_takeover__active_spoken_alarm__dark_md.png",
+        "04_patient_routines_and_alert/06_alert_takeover__test_alert_preview__dark_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=youtube&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d05_yt_02",
+      "cta": "Run the 5-Second Test Alert on Google Play"
+    },
+    {
+      "content_id": "mc_d06_li_02",
+      "asset_id": "car_02_free_for_parents",
+      "platform": "linkedin",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "post_as_images_carousel",
+      "scheduled_at": "2026-12-21T16:00:00Z",
+      "title": "Why Patients Never Pay in MemoCare (Even If a Caregiver Cancels)",
+      "hook": "Locking an older adult's medication alarms behind a 2-med paywall is broken.",
+      "caption": "Across Google Play reviews, the #1 frustration with legacy pill trackers is sudden subscription caps or ads near 'Mark as Taken' buttons.\n\nWe designed MemoCare around a simple ethical rule: Patients never pay. Their alarms never stop, their Doctor Visit PDFs stay free, and there are zero ads.\n\nCaregivers get a 30-day free trial for real-time cloud alerts ($4.99/mo afterward covering all connected loved ones) and keep free view-only status if they don't upgrade.\n\nExplore MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=linkedin&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d06_li_02",
+      "screenshot_paths": [
+        "07_pricing_system_and_themes/01_paywall__active_30d_trial__light_md.png",
+        "06_caregiver_mode/04_caregiver_overview__free_view_only__light_md.png",
+        "06_caregiver_mode/03_caregiver_overview__trial_ending_7d__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=linkedin&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d06_li_02",
+      "cta": "See MemoCare's pricing model on Google Play"
+    },
+    {
+      "content_id": "mc_d07_fb_02",
+      "asset_id": "car_03_linked_chains_safety",
+      "platform": "facebook",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "carousel",
+      "scheduled_at": "2026-12-22T13:30:00Z",
+      "title": "Late Breakfast? Shift Reminders in One Tap (And Pause Linked Steps Safely)",
+      "hook": "Fixed 8:00 AM alarms don't work when breakfast happens at 9:15.",
+      "caption": "With MemoCare's 'Just Happened?' meal shifter, your parent taps 'Breakfast Now' and today's after-breakfast routine adjusts automatically. And if Step 1 is skipped, linked Step 2 pauses automatically with a safety check.\n\nGet MemoCare free for patients on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=facebook&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d07_fb_02",
+      "screenshot_paths": [
+        "03_patient_today/07_today__just_happened_expanded__light_md.png",
+        "03_patient_today/09_today__paused_chain_after_skip__light_md.png",
+        "03_patient_today/06_run_anyway__safety_warning_dialog__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=facebook&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d07_fb_02",
+      "cta": "Download MemoCare free on Google Play"
+    },
+    {
+      "content_id": "mc_d08_ig_03",
+      "asset_id": "car_02_free_for_parents",
+      "platform": "instagram",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "carousel",
+      "scheduled_at": "2026-12-23T14:00:00Z",
+      "title": "No 2-Med Limit. No Pop-Up Ads. Patients Never Pay.",
+      "hook": "Your parents shouldn't have to close video ads just to mark a morning tablet done.",
+      "caption": "Swipe through what stays 100% free forever for older adults in MemoCare: unlimited routines, full-screen spoken alarms, offline reliability, and Doctor Visit PDFs. Save & share with a family member.\n\nDownload via link in bio.",
+      "screenshot_paths": [
+        "07_pricing_system_and_themes/01_paywall__active_30d_trial__light_md.png",
+        "03_patient_today/01_today__active_spotlight_and_chain__light_md.png",
+        "06_caregiver_mode/08_caregiver_log_settings__free_pdf_and_more__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=instagram&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d08_ig_03",
+      "cta": "Save & share with your family group"
+    },
+    {
+      "content_id": "mc_d09_yt_03",
+      "asset_id": "vid_03_6h_offline_honesty",
+      "platform": "youtube",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "youtube_short",
+      "scheduled_at": "2026-12-24T15:00:00Z",
+      "title": "Caregiver App That Warns You When Your Parent's Phone Goes Offline",
+      "hook": "If your parent's phone loses Wi-Fi, does your reminder app tell you—or pretend everything is 100%?",
+      "caption": "MemoCare uses a quiet 2-hour heartbeat and alerts you if your parent's phone hasn't synced for 6+ hours—while their local alarms keep working 100% offline.\n\nDownload MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=youtube&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d09_yt_03\n\n#LongDistanceCaregiving #NRI #AgingParents #MemoCare",
+      "screenshot_paths": [
+        "06_caregiver_mode/01_caregiver_overview__synced_healthy__light_md.png",
+        "06_caregiver_mode/02_caregiver_overview__offline_6h_warning__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=youtube&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d09_yt_03",
+      "cta": "Get honest Care Circle alerts on Google Play"
+    },
+    {
+      "content_id": "mc_d10_li_03",
+      "asset_id": "car_03_linked_chains_safety",
+      "platform": "linkedin",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "post_as_images_carousel",
+      "scheduled_at": "2026-12-25T16:30:00Z",
+      "title": "Designing Safe Routine Chains & Meal Anchors for Older Adults",
+      "hook": "Real life doesn't run on rigid 8:00 AM clock alarms.",
+      "caption": "Two product decisions that shaped MemoCare:\n1. Meal Anchors + 'Just Happened?': One tap shifts today's after-breakfast or after-lunch steps when meals run late.\n2. Linked Chains with Auto-Pause: If Step 1 is skipped, Step 2 pauses automatically instead of firing blindly—requiring explicit confirmation to Run Anyway.\n\nSimple, calm UX for seniors; real peace of mind for families.\n\nTry MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=linkedin&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d10_li_03",
+      "screenshot_paths": [
+        "03_patient_today/07_today__just_happened_expanded__light_md.png",
+        "03_patient_today/09_today__paused_chain_after_skip__light_md.png",
+        "03_patient_today/06_run_anyway__safety_warning_dialog__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=linkedin&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d10_li_03",
+      "cta": "Explore MemoCare on Google Play"
+    },
+    {
+      "content_id": "mc_d11_fb_03",
+      "asset_id": "vid_04_meal_shift_and_chains",
+      "platform": "facebook",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "reel",
+      "scheduled_at": "2026-12-26T14:00:00Z",
+      "title": "When Breakfast Runs Late, One Tap Shifts Your Parent's Routine",
+      "hook": "Tired of alarms ringing before breakfast is even on the table?",
+      "caption": "Anchor routines to Wake Up, Breakfast, Lunch, or Dinner—and tap 'Just Happened?' to adjust today's schedule in seconds.\n\nDownload MemoCare free for patients on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=facebook&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d11_fb_03",
+      "screenshot_paths": [
+        "03_patient_today/07_today__just_happened_expanded__light_md.png",
+        "06_caregiver_mode/07_caregiver_routines__remote_chains_and_meals__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=facebook&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d11_fb_03",
+      "cta": "Download MemoCare on Google Play"
+    },
+    {
+      "content_id": "mc_d12_ig_04",
+      "asset_id": "vid_01_whatsapp_setup",
+      "platform": "instagram",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "reel",
+      "scheduled_at": "2026-12-27T13:30:00Z",
+      "title": "Send One WhatsApp Link to Set Up Mom & Dad's Routine",
+      "hook": "Living in another city? Here's how to set up your parent's reminders in 2 minutes.",
+      "caption": "Draft from their prescription on your phone, send one WhatsApp invite link, and stay in sync with consent—plus send Gentle Family Notes that speak aloud on their Today screen.\n\nLink in bio to download MemoCare free for parents.",
+      "screenshot_paths": [
+        "02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
+        "06_caregiver_mode/09_caregiver_send_note__dialog__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=instagram&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d12_ig_04",
+      "cta": "Tag a sibling who helps care for your parents"
+    },
+    {
+      "content_id": "mc_d12_yt_04",
+      "asset_id": "vid_04_meal_shift_and_chains",
+      "platform": "youtube",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "youtube_short",
+      "scheduled_at": "2026-12-27T16:00:00Z",
+      "title": "Meal-Anchored Pill Reminders + Linked Safety Chains (MemoCare)",
+      "hook": "What if Step 1 is skipped? Don't let Step 2 ring blindly.",
+      "caption": "MemoCare lets you anchor routines to meals and link follow-up steps safely—automatically pausing Step 2 if Step 1 is skipped.\n\nDownload MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=youtube&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d12_yt_04\n\n#MedicationSafety #SeniorCare #FamilyCaregiver #MemoCare",
+      "screenshot_paths": [
+        "03_patient_today/07_today__just_happened_expanded__light_md.png",
+        "03_patient_today/09_today__paused_chain_after_skip__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=youtube&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d12_yt_04",
+      "cta": "Try MemoCare free on Google Play"
+    },
+    {
+      "content_id": "mc_d13_fb_04",
+      "asset_id": "car_04_doctor_pdf_and_themes",
+      "platform": "facebook",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "carousel",
+      "scheduled_at": "2026-12-28T14:00:00Z",
+      "title": "Free Doctor Visit PDFs + High Contrast Extra-Large Print for Seniors",
+      "hook": "Stop scrambling before doctor appointments to remember what was taken or skipped.",
+      "caption": "Export 7-day, 30-day, or all-time logs as a clean Doctor Visit PDF—100% free for everyone. Plus High Contrast + Extra Large text and Warm Night mode for older eyes.\n\nGet MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=facebook&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d13_fb_04",
+      "screenshot_paths": [
+        "06_caregiver_mode/08_caregiver_log_settings__free_pdf_and_more__light_md.png",
+        "07_pricing_system_and_themes/06_today__active_spotlight__hc_xl.png",
+        "07_pricing_system_and_themes/08_alert_takeover__active_spoken_alarm__dark_xl.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=facebook&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d13_fb_04",
+      "cta": "Download MemoCare free on Google Play"
+    },
+    {
+      "content_id": "mc_d14_li_04",
+      "asset_id": "car_04_doctor_pdf_and_themes",
+      "platform": "linkedin",
+      "postiz_integration_id": "MANUAL_UPLOAD",
+      "format": "post_as_images_carousel",
+      "scheduled_at": "2026-12-29T16:00:00Z",
+      "title": "Accessibility Without Compromising Dignity: High Contrast, XL Print & Free Doctor PDFs",
+      "hook": "Good senior accessibility isn't just bigger fonts—it's single-line button protection and zero clutter.",
+      "caption": "In MemoCare, we built three calm themes (Warm Light, Warm Night, High Contrast), three text scales (up to XL with single-line button protection), Slow & Clear Voice alerts, and free on-device Doctor Visit PDF exports.\n\nNo ads, zero-PHI analytics, and patients never pay.\n\nDownload MemoCare on Google Play: https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=linkedin&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d14_li_04",
+      "screenshot_paths": [
+        "07_pricing_system_and_themes/06_today__active_spotlight__hc_xl.png",
+        "07_pricing_system_and_themes/05_today__active_spotlight__dark_md.png",
+        "05_patient_history_and_settings/05_settings__visual_comfort_and_voice__light_md.png",
+        "06_caregiver_mode/08_caregiver_log_settings__free_pdf_and_more__light_md.png"
+      ],
+      "utm_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare&utm_source=linkedin&utm_medium=organic_social&utm_campaign=memocare_14d_sprint&utm_content=mc_d14_li_04",
+      "cta": "Try MemoCare on Android"
+    }
+  ]
+}

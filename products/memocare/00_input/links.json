@@ -1,0 +1,33 @@
+{
+  "product_slug": "memocare",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.moyeen.memocare",
+  "landing_page_url": "https://moyeenhaider3.github.io/memocare/",
+  "primary_markets": [
+    "India",
+    "NRI Diaspora (US/UK/UAE/Canada)",
+    "Global English"
+  ],
+  "brand_colors": {
+    "primary_teal": "#155E63",
+    "accent_green": "#357A54",
+    "warm_amber": "#C46835",
+    "warm_bg": "#FAF6F0"
+  },
+  "supporting_palette": {
+    "surface": "#FFFFFF",
+    "surface_variant": "#F2ECE2",
+    "outline": "#E5DACB",
+    "soft_mist_teal": "#D8EFEF",
+    "pale_sage": "#E2F2E8",
+    "warm_amber_bg": "#FFF1E6",
+    "calm_crimson": "#B8372C",
+    "soft_crimson_bg": "#FDECEB",
+    "ink_primary": "#1D2425",
+    "ink_muted": "#5A6566",
+    "night_bg": "#121A1C",
+    "night_surface": "#1B2628",
+    "night_teal": "#76C7CC",
+    "alert_deep_canvas": "#0D3840",
+    "alert_done_emerald": "#2E7D52"
+  }
+}

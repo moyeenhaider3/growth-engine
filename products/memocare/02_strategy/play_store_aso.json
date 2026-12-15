@@ -1,0 +1,55 @@
+{
+  "product_slug": "memocare",
+  "package_id": "com.moyeen.memocare",
+  "title": "MemoCare: Family Pill Reminder",
+  "title_char_count": 30,
+  "short_description": "Spoken alarms for parents, real-time family alerts. Free for patients, no ads.",
+  "short_description_char_count": 78,
+  "primary_keywords": [
+    "family pill reminder",
+    "medication reminder for elderly parents",
+    "spoken medicine alarm",
+    "caregiver medication tracker",
+    "pill reminder no ads",
+    "senior medication reminder"
+  ],
+  "full_description": "MemoCare is a calm daily medication and routine companion built for older adults and connected with family caregivers in real time. Patients never pay, and MemoCare is 100% ad-free.\n\nWhether you live across town or in another country, MemoCare helps you support aging parents without constant \"Did you take it?\" phone calls—while respecting their independence and privacy.\n\nBUILT FOR OLDER ADULTS (100% FREE FOREVER)\n• Full-Screen Spoken Alarms: Wakes the lock screen with large \"I've Done It\", \"Snooze for 10 min\", and \"Skip This Time\" buttons—and reads reminders aloud (with an optional Slow & Clear Voice).\n• 5-Second Test Alert: Guided Alarm Setup checks Android notifications, exact alarms, lock-screen alerts, and battery settings, then lets you test a real 5-second alert before relying on it.\n• Late Breakfast? Shift in One Tap: Anchor reminders to Wake Up, Breakfast, Lunch, Dinner, or Bedtime, and tap \"Just Happened?\" to shift today's schedule when meals run late.\n• Safer Linked Chains: Chain Step 2 after Step 1. If Step 1 is skipped, MemoCare automatically pauses the follow-up and asks for confirmation before running anyway.\n• Calm, Readable Design: Choose Warm Light, Warm Night, or High Contrast themes with Medium, Large, or Extra Large text and large touch targets.\n• Works 100% Offline: Core alarms, local logs, reboot recovery, and timezone updates work even without internet.\n\nBUILT FOR FAMILY CAREGIVERS\n• Set Up on Your Phone First: Draft reminders from your parent's prescription in two steps and send a single WhatsApp or SMS invite link. No confusing setup on their phone.\n• Consent-First Care Circle: Your parent sees exactly what is shared (and that texts, photos, and other apps stay private) and taps Approve before anything connects.\n• Real-Time Alerts & 6-Hour Offline Check: Receive push notifications (with background fallback) if a step is missed, skipped (with reason), or if your parent's phone has not synced for 6+ hours. MemoCare never shows \"100%\" when a phone is offline.\n• Remote Routine & Meal Edits: Update schedules, adjust meal times, or send warm Gentle Family Notes that speak aloud on their Today screen.\n• Multi-Parent Support: Switch between Mom and Dad in one dashboard.\n• Free Doctor Visit PDFs: Export 7-day, 30-day, or all-time adherence logs as a clean PDF—100% free for both patients and caregivers.\n\nHONEST PRICING & PRIVACY\n• Patients Never Pay: 100% free forever. Existing alarms never stop if a caregiver's trial ends.\n• Caregivers: Start with a 30-day free trial of MemoCare Gold ($4.99/month via Google Play afterward, covering all connected loved ones). If you do not upgrade, you keep free view-only daily status, one-tap calling, and free Doctor PDF exports.\n• 100% Ad-Free & Zero Data Selling: No ads, no data brokers, and privacy-safe analytics (zero PHI).\n\nIMPORTANT MEDICAL DISCLAIMER\nMemoCare is a personal organization and family communication tool designed to help users remember daily routines and track adherence history. It does not provide medical advice, diagnosis, or treatment, and does not supply preset medication regimens. Always enter and confirm medication names, dosages, and timings directly from your prescription and consult a qualified healthcare professional before making medical changes.",
+  "full_description_char_count": 3331,
+  "play_store_screenshots": [
+    {
+      "order": 1,
+      "slot_role": "Hero — Spoken Lock-Screen Alarm",
+      "screenshot_path": "04_patient_routines_and_alert/05_alert_takeover__active_spoken_alarm__dark_md.png",
+      "callout_headline": "Full-Screen Spoken Alarms Parents Can't Miss",
+      "target_persona": "Both"
+    },
+    {
+      "order": 2,
+      "slot_role": "Caregiver-First WhatsApp Setup",
+      "screenshot_path": "02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
+      "callout_headline": "Set Up on Your Phone, Share One WhatsApp Link",
+      "target_persona": "Buyer"
+    },
+    {
+      "order": 3,
+      "slot_role": "6-Hour Offline Honesty & Caregiver Alerts",
+      "screenshot_path": "06_caregiver_mode/02_caregiver_overview__offline_6h_warning__light_md.png",
+      "callout_headline": "Know If a Step Is Missed—Or Phone Goes Offline",
+      "target_persona": "Buyer"
+    },
+    {
+      "order": 4,
+      "slot_role": "Meal-Anchored Shifting & Linked Chains",
+      "screenshot_path": "03_patient_today/07_today__just_happened_expanded__light_md.png",
+      "callout_headline": "Late Breakfast? Shift Meal Reminders in One Tap",
+      "target_persona": "Both"
+    },
+    {
+      "order": 5,
+      "slot_role": "Free Doctor PDF & Patients Never Pay",
+      "screenshot_path": "06_caregiver_mode/08_caregiver_log_settings__free_pdf_and_more__light_md.png",
+      "callout_headline": "Free Doctor PDFs. Patients Never Pay. Zero Ads.",
+      "target_persona": "Both"
+    }
+  ]
+}

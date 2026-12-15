@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "MemoCare",
+    "primary_teal": "#155E63",
+    "accent_green": "#357A54",
+    "warm_amber": "#C46835",
+    "warm_bg": "#FAF6F0"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "tag": "DOCTOR VISITS",
+      "headline": "Stop scrambling before doctor appointments",
+      "body": "Export a clean 7-day, 30-day, or all-time PDF free.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/08_caregiver_log_settings__free_pdf_and_more__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 2,
+      "tag": "HIGH CONTRAST XL",
+      "headline": "Crisp borders and extra-large senior print",
+      "body": "Built with single-line button protection so nothing clips.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/07_pricing_system_and_themes/06_today__active_spotlight__hc_xl.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 3,
+      "tag": "WARM NIGHT",
+      "headline": "Low-glare Warm Night mode for evenings",
+      "body": "Soft slate canvas and cream text reduce screen glare.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/07_pricing_system_and_themes/05_today__active_spotlight__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 4,
+      "tag": "SPOKEN VOICE",
+      "headline": "Slow and Clear Voice reads aloud",
+      "body": "Choose Light, Night, or High Contrast and 3 text sizes.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/05_patient_history_and_settings/05_settings__visual_comfort_and_voice__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 5,
+      "tag": "LOCK SCREEN",
+      "headline": "Extra-large spoken alarms you cannot miss",
+      "body": "48dp+ touch targets make Done or Snooze easy to tap.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/07_pricing_system_and_themes/08_alert_takeover__active_spoken_alarm__dark_xl.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 6,
+      "tag": "MEMOCARE",
+      "headline": "Dignified daily care. 100% ad-free.",
+      "body": "Patients never pay. Download MemoCare free on Google Play.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/10_today__with_bottom_nav_shell__light_md.png",
+      "footer": "Download on Google Play"
+    }
+  ]
+}

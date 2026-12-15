@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "MemoCare",
+    "primary_teal": "#155E63",
+    "accent_green": "#357A54",
+    "warm_amber": "#C46835",
+    "warm_bg": "#FAF6F0"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "tag": "HONEST PRICING",
+      "headline": "Patients never pay. Alarms never stop.",
+      "body": "No 2-medicine limits or surprise lockouts for older adults.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/07_pricing_system_and_themes/01_paywall__active_30d_trial__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 2,
+      "tag": "100% AD-FREE",
+      "headline": "Zero ads near Mark Done buttons",
+      "body": "Calm daily focus with zero pop-ups or data selling.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/01_today__active_spotlight_and_chain__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 3,
+      "tag": "INCLUDED FREE",
+      "headline": "Full-screen spoken alarms stay free",
+      "body": "Wakes the lock screen and reads reminders aloud.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/04_patient_routines_and_alert/05_alert_takeover__active_spoken_alarm__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 4,
+      "tag": "FREE EXPORTS",
+      "headline": "Free Doctor Visit PDFs for everyone",
+      "body": "Export 7-day, 30-day, or all-time logs in one tap.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/08_caregiver_log_settings__free_pdf_and_more__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 5,
+      "tag": "AFTER TRIAL",
+      "headline": "Free view-only status for caregivers",
+      "body": "Keep checking today's status and calling in one tap.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/04_caregiver_overview__free_view_only__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 6,
+      "tag": "MEMOCARE GOLD",
+      "headline": "30-day caregiver trial, then $4.99/mo",
+      "body": "One plan covers all connected parents. Cancel anytime.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/03_caregiver_overview__trial_ending_7d__light_md.png",
+      "footer": "Download on Google Play"
+    }
+  ]
+}

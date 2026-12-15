@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "gws-drive": {
+      "serverUrl": "https://drivemcp.googleapis.com/mcp/v1",
+      "oauth": {
+        "clientId": "YOUR_GOOGLE_OAUTH_CLIENT_ID",
+        "clientSecret": "YOUR_GOOGLE_OAUTH_CLIENT_SECRET"
+      }
+    },
+    "gws-sheets": {
+      "serverUrl": "https://sheetsmcp.googleapis.com/mcp/v1",
+      "oauth": {
+        "clientId": "YOUR_GOOGLE_OAUTH_CLIENT_ID",
+        "clientSecret": "YOUR_GOOGLE_OAUTH_CLIENT_SECRET"
+      }
+    },
+    "gws-docs": {
+      "serverUrl": "https://docsmcp.googleapis.com/mcp/v1",
+      "oauth": {
+        "clientId": "YOUR_GOOGLE_OAUTH_CLIENT_ID",
+        "clientSecret": "YOUR_GOOGLE_OAUTH_CLIENT_SECRET"
+      }
+    },
+    "apify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

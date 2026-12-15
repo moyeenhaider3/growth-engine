@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "MemoCare",
+    "primary_teal": "#155E63",
+    "accent_green": "#357A54",
+    "warm_amber": "#C46835",
+    "warm_bg": "#FAF6F0"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "tag": "CAREGIVER GUIDE",
+      "headline": "Set up mom's routine from your phone",
+      "body": "Skip long phone calls trying to explain app settings.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/01_onboarding_and_auth/02_role_selection__default__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 2,
+      "tag": "STEP 1",
+      "headline": "Draft reminders from their prescription",
+      "body": "Enter exact names and timings, then confirm accuracy.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/02_family_pairing/01_caregiver_wizard__step1_draft_reminders__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 3,
+      "tag": "STEP 2",
+      "headline": "Send one tappable WhatsApp link",
+      "body": "Expires in 72 hours with a 6-character code backup.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 4,
+      "tag": "CONSENT FIRST",
+      "headline": "Parents preview and approve everything first",
+      "body": "Texts, photos, and calls stay private. They tap Approve.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/02_family_pairing/06_patient_invite_approval__consent_and_drafts__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 5,
+      "tag": "DAILY CALM",
+      "headline": "One calm screen for daily routines",
+      "body": "Large Mark Done buttons with Gentle Family Notes.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/01_today__active_spotlight_and_chain__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 6,
+      "tag": "MEMOCARE",
+      "headline": "Patients never pay. Zero ads.",
+      "body": "Download MemoCare free for your parent on Google Play.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/01_caregiver_overview__synced_healthy__light_md.png",
+      "footer": "Link in bio / description"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    :root {
+      --primary: #155E63;
+      --accent: #357A54;
+      --amber: #B86B2B;
+      --bg: #FAF8F5;
+      --ink: #1C2626;
+      --muted: #526161;
+      --card: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: 1080px;
+      height: 1350px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 72px;
+      overflow: hidden;
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .tag {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: rgba(21, 94, 99, 0.1);
+      color: var(--primary);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .counter {
+      font-size: 24px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .copy {
+      margin-top: 36px;
+    }
+    h1 {
+      font-size: 64px;
+      line-height: 1.12;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    p.body {
+      margin-top: 24px;
+      font-size: 32px;
+      line-height: 1.4;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .visual {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 36px 0;
+      min-height: 0;
+    }
+    .phone-frame {
+      background: var(--card);
+      border: 3px solid rgba(21, 94, 99, 0.16);
+      border-radius: 36px;
+      padding: 16px;
+      box-shadow: 0 24px 60px rgba(21, 94, 99, 0.12);
+      max-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .phone-frame img {
+      max-height: 620px;
+      max-width: 860px;
+      border-radius: 24px;
+      object-fit: contain;
+      display: block;
+    }
+    .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 2px solid rgba(21, 94, 99, 0.12);
+      padding-top: 28px;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .cta-pill {
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 12px 24px;
+      border-radius: 12px;
+      font-size: 22px;
+    }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <span class="tag" id="tag"></span>
+    <span class="counter" id="counter"></span>
+  </div>
+  <div class="copy">
+    <h1 id="headline"></h1>
+    <p class="body" id="body"></p>
+  </div>
+  <div class="visual" id="visual">
+    <div class="phone-frame">
+      <img id="screenshot" alt="Product screenshot" />
+    </div>
+  </div>
+  <div class="bottom">
+    <span id="brand"></span>
+    <span class="cta-pill" id="footer"></span>
+  </div>
+</body>
+</html>

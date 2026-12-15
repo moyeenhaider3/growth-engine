@@ -1,0 +1,391 @@
+{
+  "product_slug": "memocare",
+  "total_inspected": 55,
+  "screenshots": [
+    {
+      "path": "01_onboarding_and_auth/01_auth__google_signin__light_md.png",
+      "ui_screen_shown": "AuthScreen — Warm cream welcome with MemoCare logo, 3 value bullets (Reliable Routine Chains, Live Care Circle Sync, Remote Schedule Support), and Continue with Google button.",
+      "target_persona": "Both",
+      "core_proof_point": "One-tap Google Sign-In with private, encrypted Care Circle promise.",
+      "overlay_headline": "One-Tap Sign-In for Calm Daily Care"
+    },
+    {
+      "path": "01_onboarding_and_auth/02_role_selection__default__light_md.png",
+      "ui_screen_shown": "RoleSelectionScreen — Stacked Patient Mode ('I'm tracking my own daily care') and Caregiver Mode ('I'm setting up for a parent or loved one') cards.",
+      "target_persona": "Both",
+      "core_proof_point": "Clear two-role split separating senior Patient Mode from Caregiver Mode.",
+      "overlay_headline": "Built for Parents and Family Caregivers"
+    },
+    {
+      "path": "01_onboarding_and_auth/03_role_selection__pending_invite_banner__light_md.png",
+      "ui_screen_shown": "RoleSelectionScreen — Green banner 'Family invite ready (MC4K9P)' above Patient Mode card with 'Continue & Review Invite' CTA.",
+      "target_persona": "End-User",
+      "core_proof_point": "HTTPS invite link auto-carries code MC4K9P directly into role confirmation.",
+      "overlay_headline": "Tap One Link to Join Family"
+    },
+    {
+      "path": "01_onboarding_and_auth/04_patient_onboarding__first_reminder__light_md.png",
+      "ui_screen_shown": "OnboardingScreen — Step 1 of 2 'Set Your First Reminder' with single name field, 8:00 AM time picker, 6-character code link, and 'Save & Check Alarms' CTA.",
+      "target_persona": "End-User",
+      "core_proof_point": "One-action-per-screen onboarding with zero clutter.",
+      "overlay_headline": "Add Your First Reminder in Seconds"
+    },
+    {
+      "path": "01_onboarding_and_auth/05_guided_permissions__checklist_and_test_alert__light_md.png",
+      "ui_screen_shown": "GuidedPermissionsScreen — Step 3 of 5 'Wake Up Lock Screen' card and 5-item Alarm Checklist ending with 'Run a 5-Second Test Alert'.",
+      "target_persona": "Both",
+      "core_proof_point": "Plain-English Play-compliant permission guide with 5-Second Test Alert.",
+      "overlay_headline": "Verify Every Alarm Before You Rely"
+    },
+    {
+      "path": "01_onboarding_and_auth/06_patient_onboarding__enter_family_code__light_md.png",
+      "ui_screen_shown": "OnboardingScreen — Step 1 of 2 'Enter Your Family Invite Code' showing large 'M C 4 K 9 P' input and 'Review Family Invite' CTA.",
+      "target_persona": "End-User",
+      "core_proof_point": "Simple 6-character code fallback for seniors who prefer typing a code.",
+      "overlay_headline": "Simple 6-Character Family Code Backup"
+    },
+    {
+      "path": "02_family_pairing/01_caregiver_wizard__step1_draft_reminders__light_md.png",
+      "ui_screen_shown": "CaregiverSetupWizardScreen — Step 1 'Set Up for a Loved One' for Margaret with 3 draft reminders, template chips, and checked prescription-accuracy confirmation.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Caregiver drafts reminders from the parent's prescription before inviting them.",
+      "overlay_headline": "Set Up on Your Phone First"
+    },
+    {
+      "path": "02_family_pairing/02_caregiver_wizard__add_draft_dialog__light_md.png",
+      "ui_screen_shown": "AddDraftReminderDialog — 'Draft a Reminder' modal with prescription name field, Medical/Meal/Hydration/Lifestyle chips, 8:00 AM picker, and dose note.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Clean prescription-safe draft modal with optional dose/instruction notes.",
+      "overlay_headline": "Draft Clear Instructions From Their Prescription"
+    },
+    {
+      "path": "02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
+      "ui_screen_shown": "CaregiverSetupWizardScreen — Step 2 'Invite Ready for Margaret!' with Send via WhatsApp, Send via SMS/Text, More Share Options, and 72h code MC4K9P.",
+      "target_persona": "Buyer",
+      "core_proof_point": "One-tap WhatsApp/SMS HTTPS invite link with 72-hour expiry and 6-char fallback.",
+      "overlay_headline": "Send One WhatsApp Link to Start"
+    },
+    {
+      "path": "02_family_pairing/04_join_circle__code_entry__light_md.png",
+      "ui_screen_shown": "JoinCareCircleScreen — 'Connect a Loved One' showing Set Up for a Loved One CTA, Pending Family Invites (Margaret, MC4K9P, Awaiting Approval), and 6-char code entry.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Caregivers can manage pending invites or request access with a 6-char code.",
+      "overlay_headline": "Track Pending Invites in One Place"
+    },
+    {
+      "path": "02_family_pairing/05_join_circle__pending_approval__light_md.png",
+      "ui_screen_shown": "JoinCareCircleScreen — Confirmation banner 'Request sent to Margaret. Waiting for them to tap Approve on their phone.' and 72h/rate-limit privacy note.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Zero stealth access; caregivers wait until the parent taps Approve.",
+      "overlay_headline": "Consent-First Care, Zero Stealth Tracking"
+    },
+    {
+      "path": "02_family_pairing/06_patient_invite_approval__consent_and_drafts__light_md.png",
+      "ui_screen_shown": "PatientInviteApprovalScreen — 'Sara invited you' with 'What Sara can see' privacy summary, explicit note that texts/photos/calls stay private, and 3 checkable draft reminders.",
+      "target_persona": "End-User",
+      "core_proof_point": "Parent sees exact data shared and previews every routine before approving.",
+      "overlay_headline": "Parents Preview and Approve Everything First"
+    },
+    {
+      "path": "03_patient_today/01_today__active_spotlight_and_chain__light_md.png",
+      "ui_screen_shown": "TodayScreen — Greeting 'Good afternoon, Margaret', '1/4 Done', Note from Sara, 5s test alarm bar, Up Next card (After-Breakfast Supplement, Mark Done / Snooze 10m / Skip), and Just Happened? row.",
+      "target_persona": "End-User",
+      "core_proof_point": "One calm screen with family note, Up Next spotlight, and one-tap Mark Done.",
+      "overlay_headline": "One Calm Screen for Daily Routines"
+    },
+    {
+      "path": "03_patient_today/02_today__empty_zero_state__light_md.png",
+      "ui_screen_shown": "TodayScreen — Empty state 'Your daily care plan is ready' with '+ Add First Reminder' and 'Browse Routine Templates' CTAs.",
+      "target_persona": "End-User",
+      "core_proof_point": "Clutter-free zero state guiding new users to add their first reminder.",
+      "overlay_headline": "Start Your Care Plan Without Clutter"
+    },
+    {
+      "path": "03_patient_today/03_today__all_done_celebration__light_md.png",
+      "ui_screen_shown": "QA NOTE: Renders identical empty zero state ('Your daily care plan is ready' / '+ Add First Reminder') as 02_today__empty_zero_state__light_md.png.",
+      "target_persona": "End-User",
+      "core_proof_point": "Duplicate empty-state capture; do not use for All-Done celebration marketing.",
+      "overlay_headline": "Simple First-Run Care Plan Setup"
+    },
+    {
+      "path": "03_patient_today/04_today__consent_request_and_trial_notice__light_md.png",
+      "ui_screen_shown": "TodayScreen — Amber 'Sara's Alert Trial Ends in 5 Days' notice (reassuring patient never pays) + 'David (Son) wants to join' Approve/Decline card above Up Next.",
+      "target_persona": "End-User",
+      "core_proof_point": "Dual 7-day trial transparency and inline caregiver Approve/Decline control.",
+      "overlay_headline": "Clear Consent and Trial Transparency"
+    },
+    {
+      "path": "03_patient_today/05_skip_reason__dialog__light_md.png",
+      "ui_screen_shown": "SkipReasonDialog — 'Skip Morning Routine Tablet?' with 5 quick reason buttons and 'Your Care Circle dashboard updates automatically so family stays informed.'",
+      "target_persona": "End-User",
+      "core_proof_point": "One-tap skip reasons keep family informed without awkward phone calls.",
+      "overlay_headline": "Log Skip Reasons in One Tap"
+    },
+    {
+      "path": "03_patient_today/06_run_anyway__safety_warning_dialog__light_md.png",
+      "ui_screen_shown": "RunAnywaySafetyDialog — 'Safety Check Before Running' warning that After-Breakfast Supplement was paused because Morning Routine Tablet was skipped, with 'Keep Paused' and 'I Understand — Run Anyway'.",
+      "target_persona": "End-User",
+      "core_proof_point": "Chained step safety warning prevents taking follow-up steps out of order.",
+      "overlay_headline": "Built-In Safety Check for Linked Steps"
+    },
+    {
+      "path": "03_patient_today/07_today__just_happened_expanded__light_md.png",
+      "ui_screen_shown": "TodayScreen — Expanded 'Just Happened?' panel with 'Wake Up Now', 'Breakfast Now', 'Lunch Now' buttons above morning chained routines.",
+      "target_persona": "End-User",
+      "core_proof_point": "One-tap meal shifter adapts today's reminders when breakfast or lunch runs late.",
+      "overlay_headline": "Meal Late? Shift Reminders in One Tap"
+    },
+    {
+      "path": "03_patient_today/08_today__paused_today_banner__light_md.png",
+      "ui_screen_shown": "TodayScreen — Amber 'Alerts paused for today — They will automatically resume tomorrow morning' banner with 'Resume' button.",
+      "target_persona": "End-User",
+      "core_proof_point": "Safe one-day pause that automatically resumes the next morning.",
+      "overlay_headline": "Pause Today Safely, Resume Tomorrow"
+    },
+    {
+      "path": "03_patient_today/09_today__paused_chain_after_skip__light_md.png",
+      "ui_screen_shown": "TodayScreen — Morning Routine Tablet marked 'Skipped', and linked After-Breakfast Supplement below marked 'Paused' with 'Run Anyway' button.",
+      "target_persona": "End-User",
+      "core_proof_point": "Skipping Step 1 automatically pauses linked Step 2 in the Today list.",
+      "overlay_headline": "Linked Follow-Ups Auto-Pause on Skip"
+    },
+    {
+      "path": "03_patient_today/10_today__with_bottom_nav_shell__light_md.png",
+      "ui_screen_shown": "TodayScreen + NavigationBar — Full patient shell with Note from Sara, Up Next card, '+ Add' FAB, and 4 bottom tabs (Today, Routines, Log, Settings).",
+      "target_persona": "End-User",
+      "core_proof_point": "Four clear bottom tabs and high-contrast FAB built for older adults.",
+      "overlay_headline": "Four Simple Tabs Built for Seniors"
+    },
+    {
+      "path": "04_patient_routines_and_alert/01_routines__my_chains__light_md.png",
+      "ui_screen_shown": "RoutinesScreen — QA NOTE: Renders 'No routines yet' empty state with 'View Templates' and 'Create New' buttons (not populated chains).",
+      "target_persona": "End-User",
+      "core_proof_point": "Clean Routines empty state routing to templates or custom builder.",
+      "overlay_headline": "Build Custom Routines or Pick Templates"
+    },
+    {
+      "path": "04_patient_routines_and_alert/02_routines__safe_templates__light_md.png",
+      "ui_screen_shown": "RoutinesScreen — Templates tab stating 'MemoCare never guesses drug names or doses' with Morning & Follow-Up Chain, Twice-Daily Schedule, and Meal-Anchored Check-In cards.",
+      "target_persona": "Both",
+      "core_proof_point": "Prescription-safe routine templates with zero hardcoded drug names or doses.",
+      "overlay_headline": "Prescription-Safe Templates, Zero Guessed Doses"
+    },
+    {
+      "path": "04_patient_routines_and_alert/03_template__prescription_confirm_dialog__light_md.png",
+      "ui_screen_shown": "PrescriptionTemplateDialog — 'Morning & Follow-Up Chain' modal with editable Step 1 (Anchor: WakeUp) and Step 2 (Linked Follow-Up) prescription inputs.",
+      "target_persona": "Both",
+      "core_proof_point": "Users enter exact names, doses, and timings from their own prescription.",
+      "overlay_headline": "Enter Exact Details From Your Prescription"
+    },
+    {
+      "path": "04_patient_routines_and_alert/04_manual_setup__step1_what__light_md.png",
+      "ui_screen_shown": "ManualSetupScreen — Step 1 '1. What' with reminder name input, quick chips, Medical/Meal/Hydration/Lifestyle category chips, and optional note.",
+      "target_persona": "End-User",
+      "core_proof_point": "Calm 3-step reminder builder with large category chips.",
+      "overlay_headline": "Calm 3-Step Reminder Setup"
+    },
+    {
+      "path": "04_patient_routines_and_alert/05_alert_takeover__active_spoken_alarm__dark_md.png",
+      "ui_screen_shown": "AlertTakeoverScreen — Deep teal full-screen alarm at 8:05 AM for 'Morning Routine Tablet' with water note, 'Up next: After-Breakfast Supplement in 30 min', 'I've Done It', 'Snooze for 10 min', and 'Skip This Time'.",
+      "target_persona": "End-User",
+      "core_proof_point": "Full-screen lock-screen takeover with spoken voice and giant action buttons.",
+      "overlay_headline": "Full-Screen Spoken Alarms You Can't Miss"
+    },
+    {
+      "path": "04_patient_routines_and_alert/06_alert_takeover__test_alert_preview__dark_md.png",
+      "ui_screen_shown": "AlertTakeoverScreen — 'TEST ALERT • 9:41 AM' confirming 'Your phone woke up and spoke aloud cleanly. Alarms are ready!' with 'Yes, I Saw & Heard It!' button.",
+      "target_persona": "Both",
+      "core_proof_point": "Safe 5-second test alert proves lock-screen wake and voice work before real doses.",
+      "overlay_headline": "5-Second Test Proves Alarms Actually Ring"
+    },
+    {
+      "path": "04_patient_routines_and_alert/07_manual_setup__step2_when_and_chain__light_md.png",
+      "ui_screen_shown": "ManualSetupScreen — Step 2 '2. When' showing Specific Time, Around a Daily Routine, and selected 'After Another Task' with prerequisite task picker.",
+      "target_persona": "End-User",
+      "core_proof_point": "Three flexible trigger modes including step-by-step task chaining.",
+      "overlay_headline": "Chain Steps Automatically After Prior Tasks"
+    },
+    {
+      "path": "04_patient_routines_and_alert/08_manual_setup__step3_notes_and_review__light_md.png",
+      "ui_screen_shown": "ManualSetupScreen — Step 3 '3. Review' with Every Day/Weekdays/Weekends chips, day circles, plain-English Summary card, and 'Save Reminder' button.",
+      "target_persona": "End-User",
+      "core_proof_point": "Plain-English schedule summary before saving prevents timing mistakes.",
+      "overlay_headline": "Plain-English Summary Before You Save"
+    },
+    {
+      "path": "05_patient_history_and_settings/01_history__adherence_and_doctor_pdf__light_md.png",
+      "ui_screen_shown": "HistoryScreen — QA NOTE: Renders 'Ready to Track' empty state (0 done/skipped/missed/snoozed, disabled Doctor PDF) identical to 02_history__empty_state__light_md.png.",
+      "target_persona": "Both",
+      "core_proof_point": "Shows 7 Days / 30 Days / All Time tabs and Doctor PDF layout (empty state).",
+      "overlay_headline": "7-Day to All-Time Care Log"
+    },
+    {
+      "path": "05_patient_history_and_settings/02_history__empty_state__light_md.png",
+      "ui_screen_shown": "HistoryScreen — Care Log empty zero state ('Ready to Track', 'No entries for this view').",
+      "target_persona": "End-User",
+      "core_proof_point": "Clean Care Log zero state before first completed or skipped step.",
+      "overlay_headline": "Automatic Daily Care History Log"
+    },
+    {
+      "path": "05_patient_history_and_settings/03_settings__comfort_and_care_circle__light_md.png",
+      "ui_screen_shown": "SettingsScreen — Care Circle code MC4K9P (72h expiry) with WhatsApp/SMS share, Pending Request from David (Son), Connected Caregiver Sara (5d trial notice + Remove), and profile fields.",
+      "target_persona": "End-User",
+      "core_proof_point": "Patient controls 72h invite sharing, caregiver approvals, and instant removal.",
+      "overlay_headline": "Full Patient Control Over Family Sharing"
+    },
+    {
+      "path": "05_patient_history_and_settings/04_guide__family_how_it_works__light_md.png",
+      "ui_screen_shown": "MemoCareGuideScreen — 'How MemoCare Works' plain-English cards for Daily Routine Anchors, Safe Step-by-Step Chains, Consent-First Family Care Circle, and Blank Routine Templates.",
+      "target_persona": "Both",
+      "core_proof_point": "Built-in family guide explains anchors, chains, and consent in plain English.",
+      "overlay_headline": "Plain-English Guide Built Right In"
+    },
+    {
+      "path": "05_patient_history_and_settings/05_settings__visual_comfort_and_voice__light_md.png",
+      "ui_screen_shown": "SettingsScreen — 'Display & Spoken Voice' section showing Light/Night/Contrast, Medium/Large/XL text, Read Alerts Aloud, and Slow & Clear Voice toggles.",
+      "target_persona": "End-User",
+      "core_proof_point": "Three calm themes, three text scales, and Slow & Clear Voice assistance.",
+      "overlay_headline": "Themes, Large Print, and Slow Voice"
+    },
+    {
+      "path": "06_caregiver_mode/01_caregiver_overview__synced_healthy__light_md.png",
+      "ui_screen_shown": "CaregiverOverviewTab — 'Margaret', green 'Last synced 10m ago' pill, 2 Unread Care Alerts card (Call / Note / View All), 50% progress ring, Call & Send Note, Pause toggle, and Today's Schedule.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Live Caregiver dashboard with Last Synced heartbeat, alerts, Call, and Send Note.",
+      "overlay_headline": "Peace of Mind for Family — Anywhere"
+    },
+    {
+      "path": "06_caregiver_mode/02_caregiver_overview__offline_6h_warning__light_md.png",
+      "ui_screen_shown": "CaregiverOverviewTab — Amber 'Last synced 7h ago' pill and warning card 'Margaret's phone may be offline — check in directly if a dose is due.'",
+      "target_persona": "Buyer",
+      "core_proof_point": "Proactive 6-hour offline-parent warning prevents silent false confidence.",
+      "overlay_headline": "Know Immediately If Parent Goes Offline"
+    },
+    {
+      "path": "06_caregiver_mode/03_caregiver_overview__trial_ending_7d__light_md.png",
+      "ui_screen_shown": "CaregiverOverviewTab — 'Caregiver trial ends in 5 days' banner ($4.99/month after day 30; free view-only, calling & Doctor PDFs stay free; loved one's alarms NEVER stop).",
+      "target_persona": "Buyer",
+      "core_proof_point": "Upfront 7-day trial notice with explicit guarantee that parent alarms never stop.",
+      "overlay_headline": "Honest Pricing With Zero Surprise Lockouts"
+    },
+    {
+      "path": "06_caregiver_mode/04_caregiver_overview__free_view_only__light_md.png",
+      "ui_screen_shown": "CaregiverOverviewTab — 'Free View-Only Mode — Automatic Alerts Paused' banner with 'Resume Alerts with MemoCare Gold' CTA while progress ring and schedule remain visible.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Free caregivers keep live view-only status, calling, and Doctor PDFs forever.",
+      "overlay_headline": "View-Only Status Stays Free Forever"
+    },
+    {
+      "path": "06_caregiver_mode/05_caregiver_alerts__unread_skipped_and_missed__light_md.png",
+      "ui_screen_shown": "CaregiverAlertsTab — 'Care Alerts' showing Skipped (Evening Routine Check-In, Reason: 'Not feeling well today') and Missed (Midday Hydration Check-In) cards with Call, Note, and Reviewed buttons.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Instant skipped/missed alerts with patient's skip reason and one-tap Call.",
+      "overlay_headline": "Instant Missed and Skipped Routine Alerts"
+    },
+    {
+      "path": "06_caregiver_mode/06_caregiver_alerts__all_caught_up__light_md.png",
+      "ui_screen_shown": "CaregiverAlertsTab — 'No unread alerts' card with 'Last synced 10m ago. You'll receive a push alert if a reminder is skipped or missed.'",
+      "target_persona": "Buyer",
+      "core_proof_point": "Calm all-clear state with explicit Last Synced timestamp.",
+      "overlay_headline": "Quiet Reassurance When Everything's On Track"
+    },
+    {
+      "path": "06_caregiver_mode/07_caregiver_routines__remote_chains_and_meals__light_md.png",
+      "ui_screen_shown": "CaregiverRoutinesTab — 'Remote Routines' with Shared Meal Anchor Times (Breakfast 8:00 AM, Lunch 1:00 PM, Dinner 7:30 PM), templates, and indented +30 min linked chain toggles.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Caregivers remotely manage linked routine chains and shared meal-anchor times.",
+      "overlay_headline": "Manage Routines and Meal Times Remotely"
+    },
+    {
+      "path": "06_caregiver_mode/08_caregiver_log_settings__free_pdf_and_more__light_md.png",
+      "ui_screen_shown": "CaregiverLogAndSettingsTab — 'Share Doctor PDF (3 logs)' CTA, Recent Activity (2 Done, 1 Skipped with reason), and Caregiver Settings (15-min Background Alert Checks, Appearance, Text Size).",
+      "target_persona": "Buyer",
+      "core_proof_point": "Free Doctor Visit PDF export with populated adherence logs and background check toggle.",
+      "overlay_headline": "Free Doctor Visit PDFs in One Tap"
+    },
+    {
+      "path": "06_caregiver_mode/09_caregiver_send_note__dialog__light_md.png",
+      "ui_screen_shown": "SendFamilyNoteDialog — 'Send Gentle Note to Margaret' modal with message box and 3 warm quick-suggestion pills.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Warm family notes display and speak aloud on the parent's Today screen.",
+      "overlay_headline": "Send Warm Notes That Speak Aloud"
+    },
+    {
+      "path": "06_caregiver_mode/10_caregiver_remote_editor__dialog__light_md.png",
+      "ui_screen_shown": "RemoteReminderEditorDialog — 'Edit Routine' modal for Morning Routine Tablet (Medical, Standalone/Meal, Breakfast, Before, Offset 0 min, Save & Sync).",
+      "target_persona": "Buyer",
+      "core_proof_point": "Remote editing of routine timing, meal anchors, and linked steps.",
+      "overlay_headline": "Update Parent Schedules From Your Phone"
+    },
+    {
+      "path": "06_caregiver_mode/11_caregiver_overview__multi_parent_and_paused__light_md.png",
+      "ui_screen_shown": "CaregiverOverviewTab + NavigationBar — Multi-parent chips ('Margaret', 'Arthur'), 'Paused for today (Resumes tomorrow)', and 4-tab Caregiver bar with badged 'Alerts (2)'.",
+      "target_persona": "Buyer",
+      "core_proof_point": "One caregiver dashboard switches between both parents with badged alert tabs.",
+      "overlay_headline": "Care for Both Parents From One App"
+    },
+    {
+      "path": "07_pricing_system_and_themes/01_paywall__active_30d_trial__light_md.png",
+      "ui_screen_shown": "PremiumPaywallScreen — 'Pricing & MemoCare Gold' stating 'Only the Caregiver pays — one subscription covers your family. Try full cloud alerts free for 30 days. Your loved one's alarms NEVER stop.' and Always Free Forever list.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Transparent pricing: Patients never pay, Doctor PDFs are free, 30-day caregiver trial.",
+      "overlay_headline": "Patients Never Pay. Alarms Never Stop."
+    },
+    {
+      "path": "07_pricing_system_and_themes/02_paywall__post_trial_free_view_only__light_md.png",
+      "ui_screen_shown": "PremiumPaywallScreen — QA NOTE: Identical top viewport to 01_paywall__active_30d_trial__light_md.png showing MemoCare Gold header and Always Free Forever section.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Reiterates free view-only caregiver access and free Doctor PDFs.",
+      "overlay_headline": "Free View-Only Access After 30-Day Trial"
+    },
+    {
+      "path": "07_pricing_system_and_themes/03_app_upgrade__optional_update_dialog__light_md.png",
+      "ui_screen_shown": "AppUpgradeDialog — 'Update Available (Version 2.1.0)' modal with 'Later' and 'Update Now' buttons.",
+      "target_persona": "Both",
+      "core_proof_point": "Non-blocking optional app update dialog.",
+      "overlay_headline": "Smooth, Non-Intrusive App Updates"
+    },
+    {
+      "path": "07_pricing_system_and_themes/04_app_upgrade__force_update_dialog__light_md.png",
+      "ui_screen_shown": "AppUpgradeDialog — 'Major Update Required (Version 3.0.0)' modal with single 'Update Now' button to protect sync and alarm reliability.",
+      "target_persona": "Both",
+      "core_proof_point": "Safety update prompt protecting Care Circle sync and alarm reliability.",
+      "overlay_headline": "Safety Updates Protect Alarm Reliability"
+    },
+    {
+      "path": "07_pricing_system_and_themes/05_today__active_spotlight__dark_md.png",
+      "ui_screen_shown": "TodayScreen — Warm Night dark theme showcase with deep slate canvas, soft teal Up Next card, and legible cream text.",
+      "target_persona": "End-User",
+      "core_proof_point": "Low-glare Warm Night theme for comfortable evening use.",
+      "overlay_headline": "Gentle Warm Night Mode for Evenings"
+    },
+    {
+      "path": "07_pricing_system_and_themes/06_today__active_spotlight__hc_xl.png",
+      "ui_screen_shown": "TodayScreen — High Contrast + Extra Large text showcase with crisp black borders, pure white cards, and zero clipped or wrapped CTA buttons.",
+      "target_persona": "End-User",
+      "core_proof_point": "High Contrast + XL senior print with zero button clipping or overlap.",
+      "overlay_headline": "High Contrast and Extra Large Senior Print"
+    },
+    {
+      "path": "07_pricing_system_and_themes/07_caregiver_overview__synced_healthy__dark_md.png",
+      "ui_screen_shown": "CaregiverOverviewTab — Warm Night dark mode caregiver dashboard. QA NOTE: 'Margaret' and 'Today's Schedule' headers render dark text on dark background (low contrast).",
+      "target_persona": "Buyer",
+      "core_proof_point": "Dark mode caregiver check-in (needs header contrast fix before marketing use).",
+      "overlay_headline": "Late-Night Caregiver Check-In Mode"
+    },
+    {
+      "path": "07_pricing_system_and_themes/08_alert_takeover__active_spoken_alarm__dark_xl.png",
+      "ui_screen_shown": "AlertTakeoverScreen — Full-screen spoken alarm at Extra Large text scale with large 'I've Done It' and 'Snooze for 10 min' buttons and zero clipping.",
+      "target_persona": "End-User",
+      "core_proof_point": "Ultra-readable full-screen spoken alarm at Extra Large typography scale.",
+      "overlay_headline": "Extra-Large Spoken Alarms for Low Vision"
+    },
+    {
+      "path": "07_pricing_system_and_themes/09_paywall__active_pro_subscriber__light_md.png",
+      "ui_screen_shown": "PremiumPaywallScreen — QA NOTE: Identical top viewport to 01_paywall__active_30d_trial__light_md.png showing MemoCare Gold header and Always Free Forever section.",
+      "target_persona": "Buyer",
+      "core_proof_point": "Consistent MemoCare Gold & Always Free Forever breakdown.",
+      "overlay_headline": "One Caregiver Plan Covers Your Family"
+    }
+  ]
+}

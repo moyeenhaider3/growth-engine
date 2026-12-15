@@ -1,0 +1,42 @@
+{
+  "asset_id": "vid_04_meal_shift_and_chains",
+  "aspect_ratio": "9:16",
+  "total_duration_sec": 25,
+  "beats": [
+    {
+      "beat_index": 1,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/01_today__active_spotlight_and_chain__light_md.png",
+      "on_screen_text": "Breakfast at 9:15 instead of 8:00?",
+      "voiceover": "Real mornings rarely run on rigid 8 AM clock alarms."
+    },
+    {
+      "beat_index": 2,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/07_today__just_happened_expanded__light_md.png",
+      "on_screen_text": "Tap Breakfast Now to shift today's steps",
+      "voiceover": "With MemoCare's Just Happened shifter, one tap on Breakfast Now moves today's after-breakfast routine."
+    },
+    {
+      "beat_index": 3,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/09_today__paused_chain_after_skip__light_md.png",
+      "on_screen_text": "Skip Step 1, Step 2 pauses safely",
+      "voiceover": "And when steps are linked, skipping Step 1 automatically pauses Step 2 so it never rings blindly."
+    },
+    {
+      "beat_index": 4,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/03_patient_today/06_run_anyway__safety_warning_dialog__light_md.png",
+      "on_screen_text": "Built-in safety check before running anyway",
+      "voiceover": "A clear safety dialog explains why it paused before letting anyone run it anyway."
+    },
+    {
+      "beat_index": 5,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/07_caregiver_routines__remote_chains_and_meals__light_md.png",
+      "on_screen_text": "Patients never pay. 100% ad-free.",
+      "voiceover": "Caregivers can adjust meal anchors remotely. Patients never pay. Get MemoCare on Google Play."
+    }
+  ]
+}

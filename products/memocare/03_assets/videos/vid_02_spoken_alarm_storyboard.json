@@ -1,0 +1,42 @@
+{
+  "asset_id": "vid_02_spoken_alarm",
+  "aspect_ratio": "9:16",
+  "total_duration_sec": 25,
+  "beats": [
+    {
+      "beat_index": 1,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/01_onboarding_and_auth/05_guided_permissions__checklist_and_test_alert__light_md.png",
+      "on_screen_text": "Why pill alarms fail silently on Android",
+      "voiceover": "A silent medication alarm is worse than no alarm at all. Battery savers often block tiny banners."
+    },
+    {
+      "beat_index": 2,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/01_onboarding_and_auth/05_guided_permissions__checklist_and_test_alert__light_md.png",
+      "on_screen_text": "Plain-English alarm checklist in 60 seconds",
+      "voiceover": "MemoCare walks you through exact alarm and lock-screen permissions in plain English."
+    },
+    {
+      "beat_index": 3,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/04_patient_routines_and_alert/06_alert_takeover__test_alert_preview__dark_md.png",
+      "on_screen_text": "5-Second Test proves it actually rings",
+      "voiceover": "Run the 5-Second Test Alert to prove the phone wakes up and speaks before you rely on it."
+    },
+    {
+      "beat_index": 4,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/04_patient_routines_and_alert/05_alert_takeover__active_spoken_alarm__dark_md.png",
+      "on_screen_text": "Full-screen spoken alarm with large buttons",
+      "voiceover": "Real reminders wake the lock screen, speak aloud with Slow and Clear Voice, and show giant buttons."
+    },
+    {
+      "beat_index": 5,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/07_pricing_system_and_themes/08_alert_takeover__active_spoken_alarm__dark_xl.png",
+      "on_screen_text": "Patients never pay. Try on Google Play.",
+      "voiceover": "Core alarms work 100% offline. Patients never pay, and MemoCare is 100% ad-free on Google Play."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "asset_id": "vid_03_6h_offline_honesty",
+  "aspect_ratio": "9:16",
+  "total_duration_sec": 24,
+  "beats": [
+    {
+      "beat_index": 1,
+      "duration_sec": 6,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/01_caregiver_overview__synced_healthy__light_md.png",
+      "on_screen_text": "What if mom's phone loses Wi-Fi?",
+      "voiceover": "Most reminder apps show 100% all good even when your parent's phone has been offline for days."
+    },
+    {
+      "beat_index": 2,
+      "duration_sec": 6,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/02_caregiver_overview__offline_6h_warning__light_md.png",
+      "on_screen_text": "Proactive alert after 6 hours offline",
+      "voiceover": "MemoCare uses a quiet 2-hour heartbeat and alerts you if their phone goes offline for 6 hours."
+    },
+    {
+      "beat_index": 3,
+      "duration_sec": 6,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/05_caregiver_alerts__unread_skipped_and_missed__light_md.png",
+      "on_screen_text": "Real-time missed and skipped alerts",
+      "voiceover": "You also get real-time alerts with background fallback if a routine is skipped or missed, plus one-tap calling."
+    },
+    {
+      "beat_index": 4,
+      "duration_sec": 6,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/04_patient_routines_and_alert/05_alert_takeover__active_spoken_alarm__dark_md.png",
+      "on_screen_text": "Local alarms keep ringing 100% offline",
+      "voiceover": "Meanwhile, their local alarms keep ringing 100% offline. Patients never pay. Download MemoCare on Google Play."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "product_slug": "memocare",
+  "personas": [
+    {
+      "id": "icp_nri_caregiver",
+      "role": "Buyer",
+      "name": "Long-Distance Adult Child (NRI / Out-of-City Caregiver)",
+      "geography": ["NRI Diaspora (US, UK, UAE, Canada)", "Metro India (children living away from parents)"],
+      "demographics": "Age 28-50, working professional caring remotely for aging parents (60-80+) on Android phones",
+      "real_anxieties": [
+        "Did Mom take her morning tablet or did she skip it because breakfast was late?",
+        "Mom's phone went silent or lost Wi-Fi and I have no idea if she's okay",
+        "If I send a complex app, Mom won't be able to set it up on her own",
+        "Constant 'Did you take your medicine?' WhatsApp texts make Mom feel nagged",
+        "Doctor asks for last month's adherence and nobody remembers what was skipped"
+      ],
+      "search_phrases": [
+        "medication reminder app for elderly parents remotely",
+        "app to track if parents took medicine",
+        "pill reminder app with family caregiver alerts android",
+        "senior friendly medicine alarm app no ads"
+      ],
+      "buying_triggers": [
+        "Parent misses a routine step or forgets during travel/late meals",
+        "Doctor appointment coming up with no adherence log",
+        "Parent gets a new Android phone or struggles with tiny notification alarms"
+      ]
+    },
+    {
+      "id": "icp_local_caregiver",
+      "role": "Buyer",
+      "name": "Local Family Caregiver (India & Global English)",
+      "geography": ["India (Tier 1 & Tier 2 cities)", "Global English"],
+      "demographics": "Adult child or spouse managing multi-step daily routines for one or both aging parents",
+      "real_anxieties": [
+        "Parent takes Step 2 too early or after skipping Step 1",
+        "Fixed 8:00 AM alarms ring before breakfast is even ready",
+        "Juggling both Mom's and Dad's schedules across separate reminders",
+        "Worried a paid app will stop parent's alarms if subscription lapses"
+      ],
+      "search_phrases": [
+        "medicine reminder app after food before food android",
+        "linked medication reminder app",
+        "free pill reminder app for senior citizens india"
+      ],
+      "buying_triggers": [
+        "New multi-step prescription where timing between steps matters",
+        "Frustration with noisy, ad-filled reminder apps"
+      ]
+    },
+    {
+      "id": "icp_senior_patient",
+      "role": "End-User",
+      "name": "Independent Older Adult (Parent)",
+      "geography": ["India", "Global English", "NRI families"],
+      "demographics": "Age 60-85, uses Android phone, values independence, may have low vision or mild hearing loss",
+      "real_anxieties": [
+        "Tiny notification banners are easy to miss when the phone is locked",
+        "Complicated forms, tiny buttons, and intrusive ads are frustrating",
+        "Don't want family secretly spying on texts, photos, or other apps",
+        "Don't want to pay for another subscription"
+      ],
+      "search_phrases": [
+        "loud spoken medicine reminder app android",
+        "large text pill reminder for seniors",
+        "simple medicine alarm app without ads"
+      ],
+      "buying_triggers": [
+        "Child sends a WhatsApp invite link to help set up routines",
+        "Missed an evening reminder because the notification was too quiet"
+      ]
+    }
+  ]
+}
