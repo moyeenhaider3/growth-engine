@@ -29,6 +29,17 @@ Update `.agents/mcp_config.json` with:
 - Google Workspace OAuth `clientId` and `clientSecret` for `gws-drive`, `gws-sheets`, and `gws-docs`
 - `APIFY_TOKEN` for `@apify/actors-mcp-server`
 
+### Optional: Local Human-Toned Reel Voiceovers (Chatterbox TTS)
+
+To generate natural, expressive 9:16 Reel voiceovers locally (MIT license, Apple Silicon MPS):
+
+```bash
+uv venv --python 3.11 .venv
+uv pip install --python .venv/bin/python chatterbox-tts
+```
+
+Then run `.agents/skills/chatterbox-voiceover/scripts/generate_voiceover.py` against any `*_storyboard.json` (see [.agents/skills/chatterbox-voiceover/SKILL.md](.agents/skills/chatterbox-voiceover/SKILL.md)).
+
 ## 2. Repository Structure
 
 ```text
