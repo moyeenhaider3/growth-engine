@@ -8,35 +8,35 @@
       "duration_sec": 5,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/01_onboarding_and_auth/02_role_selection__default__light_md.png",
       "on_screen_text": "Stop explaining app settings over the phone",
-      "voiceover": "Trying to walk your parents through app settings over a phone call rarely works."
+      "voiceover": "Walking your parents through app settings... rarely works on a call."
     },
     {
       "beat_index": 2,
       "duration_sec": 6,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/02_family_pairing/01_caregiver_wizard__step1_draft_reminders__light_md.png",
       "on_screen_text": "Draft routines from their prescription first",
-      "voiceover": "With MemoCare, you draft their daily routine from their prescription on your own Android phone first."
+      "voiceover": "With MemoCare, draft their routine first... from their prescription, on your Android phone."
     },
     {
       "beat_index": 3,
       "duration_sec": 5,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/02_family_pairing/03_caregiver_wizard__step2_share_https_link__light_md.png",
       "on_screen_text": "Send one tappable WhatsApp invite link",
-      "voiceover": "Then send one tappable WhatsApp link. No long setup forms for them to type."
+      "voiceover": "Then send one tappable WhatsApp link... no long forms to type."
     },
     {
       "beat_index": 4,
       "duration_sec": 5,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/02_family_pairing/06_patient_invite_approval__consent_and_drafts__light_md.png",
       "on_screen_text": "They preview everything and tap Approve",
-      "voiceover": "Your parent sees exactly what is shared, knows texts and photos stay private, and taps Approve."
+      "voiceover": "They'll see what's shared... texts and photos stay private... then tap Approve."
     },
     {
       "beat_index": 5,
       "duration_sec": 5,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/memocare/00_input/screenshots/06_caregiver_mode/09_caregiver_send_note__dialog__light_md.png",
       "on_screen_text": "Patients never pay. 100% ad-free.",
-      "voiceover": "Send Gentle Family Notes that speak aloud. Patients never pay, and MemoCare is 100% ad-free."
+      "voiceover": "Send Gentle Family Notes that speak aloud... Patients never pay. It's 100% ad-free."
     }
   ]
 }

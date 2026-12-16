@@ -16,6 +16,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+import perth
 import torch
 import torchaudio as ta
 from chatterbox.tts import ChatterboxTTS
@@ -156,6 +157,8 @@ def main() -> None:
     args = parser.parse_args()
 
     device = select_device(args.device)
+    if getattr(perth, "PerthImplicitWatermarker", None) is None:
+        perth.PerthImplicitWatermarker = perth.DummyWatermarker
     print(f"Loading ChatterboxTTS on device={device}...")
     model = ChatterboxTTS.from_pretrained(device=device)
 

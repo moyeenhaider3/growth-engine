@@ -31,14 +31,28 @@ Update `.agents/mcp_config.json` with:
 
 ### Optional: Local Human-Toned Reel Voiceovers (Chatterbox TTS)
 
-To generate natural, expressive 9:16 Reel voiceovers locally (MIT license, Apple Silicon MPS):
+To generate natural, expressive 9:16 Reel voiceovers locally (English, MIT license, Apple Silicon MPS):
 
 ```bash
+brew install ffmpeg   # required for -16 LUFS normalization and MP4 muxing
 uv venv --python 3.11 .venv
 uv pip install --python .venv/bin/python chatterbox-tts
 ```
 
-Then run `.agents/skills/chatterbox-voiceover/scripts/generate_voiceover.py` against any `*_storyboard.json` (see [.agents/skills/chatterbox-voiceover/SKILL.md](.agents/skills/chatterbox-voiceover/SKILL.md)).
+Then run `.agents/skills/chatterbox-voiceover/scripts/generate_voiceover.py` against any `*_storyboard.json` (see [.agents/skills/chatterbox-voiceover/SKILL.md](.agents/skills/chatterbox-voiceover/SKILL.md)):
+
+```bash
+.venv/bin/python .agents/skills/chatterbox-voiceover/scripts/generate_voiceover.py \
+  --storyboard products/<slug>/03_assets/videos/<asset_id>_storyboard.json \
+  --out products/<slug>/03_assets/videos/<asset_id>_voiceover.wav \
+  --exaggeration 0.55 \
+  --cfg-weight 0.45 \
+  --mux-video products/<slug>/03_assets/videos/<asset_id>.mp4 \
+  --mux-out products/<slug>/03_assets/videos/<asset_id>_chatterbox_test.mp4
+```
+
+- **First run:** Downloads ~3.2 GB of English `ChatterboxTTS` weights (`ResembleAI/chatterbox`) into `~/.cache/huggingface/hub/`, which are reused on all subsequent runs.
+- **Compatibility:** `generate_voiceover.py` automatically falls back to `perth.DummyWatermarker` if `pkg_resources` is absent in the Python 3.11 `.venv`.
 
 ## 2. Repository Structure
 
