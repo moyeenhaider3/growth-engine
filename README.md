@@ -45,21 +45,35 @@ Then run `.agents/skills/chatterbox-voiceover/scripts/generate_voiceover.py` aga
 ```text
 growth-engine/
 ├── .agents/
-│   ├── agents/                 # Specialist agent definitions (orchestrator, ingestor, strategist, creative, compliance, distribution, analytics)
-│   ├── rules/                  # Non-negotiable pipeline rules (01-growth-engine-law.md)
-│   ├── skills/                 # Marketing, ASO, carousel rendering, Postiz, and pipeline skills
-│   └── mcp_config.example.json # Sanitized MCP configuration template
+│   ├── agents/
+│   │   ├── growth-orchestrator.md     # L0 coordinator (organic default + opt-in extensions)
+│   │   ├── product-ingestor.md        # Stage 1: README, links, screenshots -> 01_brain/
+│   │   ├── aso-geo-strategist.md      # Stage 2: Play Store ASO, GEO brief, 14-day sprint
+│   │   ├── creative-producer.md       # Stage 3: Copy, 6-slide PNG carousels, Chatterbox Reels
+│   │   ├── compliance-auditor.md      # Stage 4: Audits Content_Queue, LongForm_SEO_ASO, Paid_Ads_Queue
+│   │   ├── distribution-ops.md        # Stage 5: Uploads & schedules approved organic rows via Postiz
+│   │   ├── analytics-miner.md         # Community radar + Postiz winning hooks feedback loop
+│   │   ├── paid-ads-strategist.md     # Opt-in: Meta Ads & Google Ads plans + creative assets
+│   │   └── marketing-growth-hacker.md # On-demand: AARRR funnel modeling, ICE backlog, Experiment Cards
+│   ├── rules/                         # Non-negotiable pipeline rules (01-growth-engine-law.md)
+│   ├── skills/
+│   │   ├── launch-product-pipeline/   # Core organic pipeline (Stages 1–5)
+│   │   ├── paid-marketing/            # Opt-in Meta & Google Ads extension workflow
+│   │   ├── agency-growth-hacker/      # Workspace Growth Hacker skill (overrides global skill)
+│   │   ├── chatterbox-voiceover/      # Local MIT-licensed human-toned Reel TTS
+│   │   └── ...                        # Marketing, ASO, carousel rendering, Postiz, ads skills
+│   └── mcp_config.example.json        # Sanitized MCP configuration template
 ├── products/
 │   └── <product_slug>/
-│       ├── 00_input/           # Source README.md, links.json, screenshots/
-│       ├── 01_brain/           # Generated product_truth.md and persistent product memory
-│       ├── 02_strategy/        # Play Store ASO, GEO brief, and 14-day sprint plan
-│       ├── 03_assets/          # Scripts, 6-slide PNG carousels, and OpenMontage MP4 videos
-│       └── 04_reports/         # Audit and analytics reports
+│       ├── 00_input/                  # Source README.md, links.json, screenshots/
+│       ├── 01_brain/                  # Generated product_truth.md and persistent product memory
+│       ├── 02_strategy/               # Play Store ASO, GEO brief, sprint_14d.json, paid_ads_plan.md
+│       ├── 03_assets/                 # Scripts, 6-slide PNG carousels, and OpenMontage + Chatterbox MP4s
+│       └── 04_reports/                # Audit and analytics reports
 ├── tools/
-│   ├── OpenMontage/            # Submodule for programmatic video/Reel rendering
-│   └── agency-agents/          # Submodule for specialist marketing agent templates
-└── skills-lock.json            # Installed skills lockfile
+│   ├── OpenMontage/                   # Submodule for programmatic video/Reel rendering
+│   └── agency-agents/                 # Submodule for specialist marketing agent templates
+└── skills-lock.json                   # Installed skills lockfile
 ```
 
 ## 3. How to Run the Pipeline
@@ -70,13 +84,27 @@ Create `products/<product_slug>/00_input/` containing:
 - `links.json` — Relevant store, landing, and social links
 - `screenshots/` — Real product screenshots used for ingestion, carousels, and Reels
 
-### Step 2: Run `launch-product-pipeline`
-Open the workspace in Antigravity and invoke the `launch-product-pipeline` skill (or ask `growth-orchestrator` to run the pipeline for `<product_slug>`).
+### Step 2: Run the Core Organic Pipeline (`launch-product-pipeline`)
+Open the workspace in Antigravity and invoke `launch-product-pipeline` (or ask `growth-orchestrator` to run the pipeline for `<product_slug>`):
 
-The pipeline executes in stages:
 1. **Preflight** — Verifies `00_input/README.md`, `00_input/screenshots/*`, Google Sheet `GrowthEngine_Master_Ledger`, and Postiz channels (or manual-upload mode).
 2. **Stage 1 (`product-ingestor`)** — Reads inputs and screenshots to build `01_brain/`.
 3. **Stage 2 (`aso-geo-strategist`)** — Generates `02_strategy/play_store_aso.json`, `geo_landing_brief.md`, and `sprint_14d.json`.
-4. **Stage 3 (`creative-producer`)** — Produces scripts, 6-slide PNG carousels, and OpenMontage Reels, backs up media to Google Drive, and logs rows to `Content_Queue`.
+4. **Stage 3 (`creative-producer`)** — Produces scripts, 6-slide PNG carousels, and OpenMontage Reels with natural local **Chatterbox TTS** narration (`.agents/skills/chatterbox-voiceover/`), backs up media to Google Drive, and logs rows to `Content_Queue`.
 5. **Stage 4 (`compliance-auditor`)** — Audits every `PENDING` row against compliance rules and product truth (triggers 1 rewrite cycle if any row fails).
 6. **Stage 5 (Human Review & `distribution-ops`)** — Review the generated Review Artifact and mark approved rows `APPROVED` in `GrowthEngine_Master_Ledger` before `distribution-ops` schedules them via Postiz.
+
+> **Note:** Paid ads are **never** triggered during normal organic runs.
+
+### Step 3 (Optional, On-Demand): Start Paid Marketing (Meta & Google Ads)
+When you are ready to run paid ads, explicitly ask:
+> *"Let's do some paid marketing for `<product_slug>`"* (or *"Start Meta and Google Ads for `<product_slug>`"*).
+
+This activates the opt-in `paid-marketing` extension (`paid-ads-strategist` -> optional `creative-producer` -> `compliance-auditor`):
+1. Reads `01_brain/` and any proven organic hooks in `01_brain/winning_hooks.json`, plus existing `03_assets/` Reels/carousels.
+2. Asks only for missing paid inputs (budget, target CPA/CPI, geos, Pixel/CAPI/GA4 tracking status).
+3. Generates `02_strategy/paid_ads_plan.md` (Meta + Google App/Search campaign structure, tracking checklist, kill/scale rules) and `02_strategy/paid_ads_creatives.json` (Meta copy + Google RSA/App assets).
+4. Logs creative sets to `Paid_Ads_Queue` in `GrowthEngine_Master_Ledger` for `compliance-auditor` and human approval (`distribution-ops` never touches `Paid_Ads_Queue`).
+
+### Step 4 (Optional, On-Demand): Growth Experimentation (`marketing-growth-hacker`)
+Ask `marketing-growth-hacker` to model your AARRR funnel, find the constraint stage, build an ICE-scored experiment backlog, or generate pre-registered Experiment Cards (`02_strategy/growth_experiments.md`). The `agency-growth-hacker` skill is tracked directly in `.agents/skills/agency-growth-hacker/` inside this repository (independent of the `tools/agency-agents` submodule).

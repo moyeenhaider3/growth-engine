@@ -17,4 +17,4 @@ subagent: true
    c. Call Postiz `integrationSchedulePostTool` with caption, uploaded media IDs, platform settings, and `scheduled_at`.
    d. Immediately update the Google Sheet row:
       `approval_status = "SCHEDULED"`, `postiz_post_id = <returned_id>`, `published_url = <url_if_available>`.
-3. Never touch `PENDING_APPROVAL`, `DRAFT`, `FAIL`, or `Community_Radar` rows.
+3. Never touch `PENDING_APPROVAL`, `DRAFT`, `FAIL`, `Community_Radar`, or `Paid_Ads_Queue` rows.

@@ -10,3 +10,7 @@ When invoked for `<product_slug>`:
 4. **Stage 3:** Invoke `creative-producer` -> generate scripts, PNG carousels, and OpenMontage Reels -> upload to Drive -> append rows to `Content_Queue`.
 5. **Stage 4:** Invoke `compliance-auditor` -> if any row is `FAIL`, trigger 1 rewrite cycle in `creative-producer` and re-audit.
 6. **Stage 5 (Review Handoff):** Output an Antigravity Review Artifact with links to `GrowthEngine_Master_Ledger`, Drive assets folder, and Play Store ASO copy, instructing the user to mark approved rows `APPROVED`.
+
+## Optional On-Demand Extensions (Trigger ONLY When Explicitly Requested)
+- **Paid Marketing (`paid-marketing` skill -> `paid-ads-strategist`):** Do **NOT** run during normal organic pipeline runs. Only extend the pipeline with `paid-marketing` when the user explicitly asks to start paid marketing, Meta Ads, or Google Ads for `<product_slug>`.
+- **Growth Experimentation (`marketing-growth-hacker`):** Invoke when the user asks for funnel modeling, ICE prioritization, or pre-registered experiment design (`02_strategy/growth_experiments.md`).
