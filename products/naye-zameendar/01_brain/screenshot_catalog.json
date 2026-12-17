@@ -1,0 +1,566 @@
+{
+  "product_slug": "naye-zameendar",
+  "count": 43,
+  "screenshots": [
+    {
+      "id": "nz_ss_01",
+      "path": "01_public_landing_and_install/01_hero_atlas__pin_selected__dark_md.png",
+      "screen": "PublicLanding Hero Atlas",
+      "persona": "Visitor",
+      "overlay_headline": "Spot emerging land growth areas across India",
+      "caption_hook": "Spot emerging land growth areas across India with 5 clear maps before brokers raise prices.",
+      "key_visuals": [
+        "Naye Zameendar gold-italic editorial wordmark",
+        "Satellite Command Atlas with interactive pins 01, 02, 03",
+        "Ring Road Exit 90/100 card and Request Private Access CTA"
+      ]
+    },
+    {
+      "id": "nz_ss_02",
+      "path": "01_public_landing_and_install/02_satellite_slider__2019_vs_2026_split__dark_md.png",
+      "screen": "SatelliteHistorySlider",
+      "persona": "Visitor",
+      "overlay_headline": "Compare 2019 and 2026 satellite views side",
+      "caption_hook": "Compare 2019 and 2026 satellite views side by side to verify real construction.",
+      "key_visuals": [
+        "Split-screen before-and-after satellite comparison imagery",
+        "Draggable vertical gold divider handle",
+        "Plain-language comparison caption below slider"
+      ]
+    },
+    {
+      "id": "nz_ss_03",
+      "path": "01_public_landing_and_install/03_five_map_stack__layer_04_terrain__dark_md.png",
+      "screen": "ExplodedFiveMapStack",
+      "persona": "Visitor",
+      "overlay_headline": "Five map checks in every report\u2014including ground",
+      "caption_hook": "Five map checks in every report\u2014including ground height and monsoon drainage safety.",
+      "key_visuals": [
+        "5-layer interactive stacked map selector (01 Satellite to 05 Verdict)",
+        "Active Layer 04 terrain relief plate",
+        "Flood-buffer and elevation explanation card"
+      ]
+    },
+    {
+      "id": "nz_ss_04",
+      "path": "01_public_landing_and_install/04_top_areas_atlas__filtered_under_1cr__dark_md.png",
+      "screen": "PublicLanding Top Areas Atlas",
+      "persona": "Visitor",
+      "overlay_headline": "Compare 19 vetted growth areas across India",
+      "caption_hook": "Compare 19 vetted growth areas across India by state and entry budget with zero hype.",
+      "key_visuals": [
+        "State and Entry Budget filter controls",
+        "Area cards displaying ScoreRing metrics and locked pocket notices",
+        "Zero AI API burn badge"
+      ]
+    },
+    {
+      "id": "nz_ss_05",
+      "path": "01_public_landing_and_install/05_sample_report_and_calculator__bengaluru_north__dark_md.png",
+      "screen": "PublicLanding Sample Report & 10x Calculator",
+      "persona": "Visitor",
+      "overlay_headline": "Inspect a full Bengaluru North sample report",
+      "caption_hook": "Inspect a full Bengaluru North sample report and download the 5-map PDF before joining.",
+      "key_visuals": [
+        "Tabbed sample report preview (Scores, Triggers, Flood Warnings, Sources)",
+        "Download Sample 5-Map PDF CTA button",
+        "10x mistake avoidance savings slider set at \u20b975 Lakhs"
+      ]
+    },
+    {
+      "id": "nz_ss_06",
+      "path": "01_public_landing_and_install/06_request_access_form__validation_error__dark_md.png",
+      "screen": "PublicLanding Request Access Form",
+      "persona": "Visitor",
+      "overlay_headline": "Explicit DPDP consent and verified inputs guard",
+      "caption_hook": "Explicit DPDP consent and verified inputs guard every private membership request.",
+      "key_visuals": [
+        "Red inline field validation messages under phone and DPDP consent checkbox",
+        "Separate unticked marketing updates opt-in checkbox",
+        "60-second Request Access form layout"
+      ]
+    },
+    {
+      "id": "nz_ss_07",
+      "path": "01_public_landing_and_install/07_request_access_form__dpdp_confirmed__dark_md.png",
+      "screen": "PublicLanding Request Access Confirmation",
+      "persona": "Visitor",
+      "overlay_headline": "Clear confirmation and advisory callback steps within",
+      "caption_hook": "Clear confirmation and advisory callback steps within 60 seconds of applying.",
+      "key_visuals": [
+        "Emerald Request Confirmed badge",
+        "3-step What happens next box for Aarav Kulkarni",
+        "Message Desk on WhatsApp button"
+      ]
+    },
+    {
+      "id": "nz_ss_08",
+      "path": "01_public_landing_and_install/08_pwa_install_sheet__ios_android_steps__dark_md.png",
+      "screen": "PWAInstallButton Guided Modal",
+      "persona": "All",
+      "overlay_headline": "Install Naye Zameendar directly to your phone",
+      "caption_hook": "Install Naye Zameendar directly to your phone home screen for one-tap mobile research.",
+      "key_visuals": [
+        "Native spring MobileBottomSheet titled Install Naye Zameendar",
+        "Three-step Safari Share / Chrome Add to Home Screen instructions",
+        "Done button with 48px touch target"
+      ]
+    },
+    {
+      "id": "nz_ss_09",
+      "path": "02_auth_and_invite_onboarding/01_invite_access_gate__pending_approval__dark_md.png",
+      "screen": "Invite-Only Access Gate",
+      "persona": "Member",
+      "overlay_headline": "Invite-only access keeps every member account personally",
+      "caption_hook": "Invite-only access keeps every member account personally verified by the advisory desk.",
+      "key_visuals": [
+        "Invite-Only Access Gate card showing signed-in demo email",
+        "Request Private Access, WhatsApp Desk, and Sign Out buttons",
+        "Advisory callback SLA promise copy"
+      ]
+    },
+    {
+      "id": "nz_ss_10",
+      "path": "02_auth_and_invite_onboarding/02_invite_access_gate__membership_paused__dark_md.png",
+      "screen": "Invite-Only Access Gate (Paused)",
+      "persona": "Member",
+      "overlay_headline": "Graceful paused-membership screen with direct desk support",
+      "caption_hook": "Graceful paused-membership screen with direct desk support and sign-out options.",
+      "key_visuals": [
+        "Heading: Your membership is currently paused",
+        "WhatsApp restoration prompt",
+        "Sign Out action button"
+      ]
+    },
+    {
+      "id": "nz_ss_11",
+      "path": "02_auth_and_invite_onboarding/03_welcome_tour_sheet__step1_of_3__dark_md.png",
+      "screen": "MemberApp Welcome Tour Sheet",
+      "persona": "Member",
+      "overlay_headline": "A quick 3-step welcome tour explains free",
+      "caption_hook": "A quick 3-step welcome tour explains free map discovery vs. confirmed credit unlocks.",
+      "key_visuals": [
+        "Quick Start Step 1 of 3 modal/bottom sheet",
+        "Gold active progress pill indicator",
+        "Skip and Next touch buttons"
+      ]
+    },
+    {
+      "id": "nz_ss_12",
+      "path": "02_auth_and_invite_onboarding/04_offline_banner__network_disconnected__dark_md.png",
+      "screen": "OfflineIndicator",
+      "persona": "All",
+      "overlay_headline": "Clear offline notice protects members on highway",
+      "caption_hook": "Clear offline notice protects members on highway site visits\u2014cached assets remain accessible.",
+      "key_visuals": [
+        "Amber top safe-area banner with WifiOff icon",
+        "Readable message about offline mode and cached reports",
+        "Underlying workspace remains visible"
+      ]
+    },
+    {
+      "id": "nz_ss_13",
+      "path": "03_member_discover_and_maps/01_find_land_wizard__step1_place_and_gps__dark_md.png",
+      "screen": "MemberApp Find Land Step 1",
+      "persona": "Member",
+      "overlay_headline": "Pick any city, town, or state across",
+      "caption_hook": "Pick any city, town, or state across India for free and inspect it on live Google Maps.",
+      "key_visuals": [
+        "3-step segmented bar (1. Place, 2. Budget, 3. Unlock)",
+        "City search box, State dropdown, and Use My Location GPS button",
+        "Horizontal swipeable starter belt chips and side/top live Google Map"
+      ]
+    },
+    {
+      "id": "nz_ss_14",
+      "path": "03_member_discover_and_maps/02_member_map__satellite_hybrid_active__dark_md.png",
+      "screen": "MemberMap",
+      "persona": "Member",
+      "overlay_headline": "Switch between live Satellite, Map, and Ground",
+      "caption_hook": "Switch between live Satellite, Map, and Ground Height layers before spending a credit.",
+      "key_visuals": [
+        "Floating Satellite / Map / Height segmented toggle in top right",
+        "You are here gold marker pin when GPS active",
+        "Bottom obsidian guidance overlay explaining unlocked details"
+      ]
+    },
+    {
+      "id": "nz_ss_15",
+      "path": "03_member_discover_and_maps/03_member_map__height_terrain_view__dark_md.png",
+      "screen": "MemberMap Terrain View",
+      "persona": "NRI Buyer",
+      "overlay_headline": "Inspect natural ground slope and terrain contours",
+      "caption_hook": "Inspect natural ground slope and terrain contours in Height mode.",
+      "key_visuals": [
+        "Height button highlighted in brushed gold (#C9A45C)",
+        "Topographic hill-shade and contour relief map view",
+        "Protected pocket unlock reminder footer"
+      ]
+    },
+    {
+      "id": "nz_ss_16",
+      "path": "03_member_discover_and_maps/04_member_map__missing_api_key_fallback__dark_md.png",
+      "screen": "MemberMap Fallback",
+      "persona": "Member",
+      "overlay_headline": "Predictable fallback card if interactive Google Maps",
+      "caption_hook": "Predictable fallback card if interactive Google Maps key is unconfigured in local dev.",
+      "key_visuals": [
+        "Centered Navigation icon in brushed gold",
+        "Live Google Map Preview heading",
+        "Clear setup instructions for interactive Satellite and Terrain layers"
+      ]
+    },
+    {
+      "id": "nz_ss_17",
+      "path": "03_member_discover_and_maps/05_find_land_wizard__step2_budget_and_2km_focus__dark_md.png",
+      "screen": "MemberApp Find Land Step 2",
+      "persona": "Member",
+      "overlay_headline": "Tailor research to your budget, holding horizon,",
+      "caption_hook": "Tailor research to your budget, holding horizon, land type, and exact ~2.5 km focus pocket.",
+      "key_visuals": [
+        "Selected \u20b940L \u2013 \u20b91Cr budget chip in gold border",
+        "Land Purpose dropdown (Residential Plot, Highway / Commercial, Farmhouse, Land Bank)",
+        "Optional ~2.5 km Pocket Focus text input"
+      ]
+    },
+    {
+      "id": "nz_ss_18",
+      "path": "03_member_discover_and_maps/06_find_land_wizard__step3_cached_free_open__dark_md.png",
+      "screen": "MemberApp Find Land Step 3 (Already Unlocked)",
+      "persona": "Member",
+      "overlay_headline": "Re-open any area you already unlocked in",
+      "caption_hook": "Re-open any area you already unlocked in 0 extra credits\u2014never pay twice for the same location.",
+      "key_visuals": [
+        "Emerald box: You already unlocked a report here \u2014 open free (0 extra credits)",
+        "Clickable report row with Open Free link",
+        "Protected 1-credit summary checklist below"
+      ]
+    },
+    {
+      "id": "nz_ss_19",
+      "path": "03_member_discover_and_maps/07_confirm_credit_sheet__explicit_1_credit_prompt__dark_md.png",
+      "screen": "Confirm 1 Research Credit Sheet",
+      "persona": "Member",
+      "overlay_headline": "Credits deduct only after your explicit tap\u2014never",
+      "caption_hook": "Credits deduct only after your explicit tap\u2014never automatically during map browsing.",
+      "key_visuals": [
+        "Header: Confirm 1 Research Credit",
+        "Shows remaining credit count and 3 included report deliverables",
+        "Not Yet and Yes, Use 1 Credit & Unlock action buttons"
+      ]
+    },
+    {
+      "id": "nz_ss_20",
+      "path": "04_ai_advisor_and_voice/01_ai_advisor_chat__free_welcome_quick_replies__dark_md.png",
+      "screen": "AiLandAdvisor Chat",
+      "persona": "Member",
+      "overlay_headline": "Chat free with the AI Land Advisor",
+      "caption_hook": "Chat free with the AI Land Advisor to narrow cities, budgets, and risk comfort first.",
+      "key_visuals": [
+        "100% Free Chat header badge and live brief summary tags",
+        "Conversational advisor bubble + quick-reply starter chips",
+        "Message composer with microphone VoiceRecorderButton and Send CTA"
+      ]
+    },
+    {
+      "id": "nz_ss_21",
+      "path": "04_ai_advisor_and_voice/02_ai_advisor_chat__voice_dictation_recording__dark_md.png",
+      "screen": "AiLandAdvisor + VoiceRecorderButton",
+      "persona": "NRI Buyer",
+      "overlay_headline": "Speak your land goals naturally\u2014Indian English voice",
+      "caption_hook": "Speak your land goals naturally\u2014Indian English voice dictation transcribes directly into chat.",
+      "key_visuals": [
+        "Active recording pulse state on VoiceRecorderButton",
+        "Transcribed city and budget requirement appearing in input",
+        "Browser microphone permission prompt context"
+      ]
+    },
+    {
+      "id": "nz_ss_22",
+      "path": "04_ai_advisor_and_voice/03_ai_advisor_chat__building_5map_report_loading__dark_md.png",
+      "screen": "AiLandAdvisor Research Generation",
+      "persona": "Member",
+      "overlay_headline": "Hyper-local ~2.5 km geo-grid resolution + grounded",
+      "caption_hook": "Hyper-local ~2.5 km geo-grid resolution + grounded Google Search & Maps verification in seconds.",
+      "key_visuals": [
+        "Animated gold spinner inside research progress panel",
+        "Status copy indicating Geo-Grid resolution and 5-Map report compilation",
+        "Disabled duplicate submit protection"
+      ]
+    },
+    {
+      "id": "nz_ss_23",
+      "path": "04_ai_advisor_and_voice/04_ai_advisor_report__hyperlocal_result_audio_playing__dark_md.png",
+      "screen": "AiLandAdvisor Unlocked Report + Audio",
+      "persona": "Member",
+      "overlay_headline": "Listen to a 60-second senior advisor voice",
+      "caption_hook": "Listen to a 60-second senior advisor voice briefing or inspect every map score and link.",
+      "key_visuals": [
+        "Calibrated 5-Map Clarity & Value-for-Money ScoreRing",
+        "Active AudioBriefingButton playback state",
+        "Saved Forever in My Reports confirmation pill"
+      ]
+    },
+    {
+      "id": "nz_ss_24",
+      "path": "04_ai_advisor_and_voice/05_ai_advisor_chat__transient_error_banner__dark_md.png",
+      "screen": "AiLandAdvisor Error Toast",
+      "persona": "Member",
+      "overlay_headline": "Credits are consumed only after live research",
+      "caption_hook": "Credits are consumed only after live research succeeds\u2014failed requests show a safe retry notice.",
+      "key_visuals": [
+        "Top ToastBanner error alert in warm red border",
+        "Friendly plain-language retry message",
+        "Credit counter unchanged"
+      ]
+    },
+    {
+      "id": "nz_ss_25",
+      "path": "05_reports_pdf_and_workspace/01_my_reports_library__empty_state__dark_md.png",
+      "screen": "MemberApp My Reports (Empty)",
+      "persona": "Member",
+      "overlay_headline": "Clear empty library state guides new members",
+      "caption_hook": "Clear empty library state guides new members straight back to Step 1.",
+      "key_visuals": [
+        "BookOpen icon in brushed gold",
+        "Heading: You have not unlocked a land report yet",
+        "Start Step 1: Pick a Place CTA button"
+      ]
+    },
+    {
+      "id": "nz_ss_26",
+      "path": "05_reports_pdf_and_workspace/02_my_reports_library__saved_cards_grid__dark_md.png",
+      "screen": "MemberApp My Reports (Populated)",
+      "persona": "Member",
+      "overlay_headline": "Every unlocked report stays in your permanent",
+      "caption_hook": "Every unlocked report stays in your permanent library\u2014re-open anytime for 0 extra credits.",
+      "key_visuals": [
+        "Two-column grid of unlocked area cards",
+        "Value-for-Money ScoreRing on each card",
+        "Emerald Saved Forever \u00b7 0 Credits label and Open Report button"
+      ]
+    },
+    {
+      "id": "nz_ss_27",
+      "path": "05_reports_pdf_and_workspace/03_unlocked_report_sheet__5map_scores_and_checklist__dark_md.png",
+      "screen": "Unlocked Report Drawer / Sheet",
+      "persona": "NRI Buyer",
+      "overlay_headline": "Inspect 5-map clarity bars, verified Google Maps",
+      "caption_hook": "Inspect 5-map clarity bars, verified Google Maps links, and tick off your 7-point site checklist.",
+      "key_visuals": [
+        "4-box snapshot (Budget Target, Value for Money, Holding Plan, 5-Map Clarity)",
+        "ReportInsightsBar per-layer visual progress bars",
+        "Audio Briefing, Download 5-Map Official PDF, and Print buttons",
+        "Interactive 7-point legal checklist"
+      ]
+    },
+    {
+      "id": "nz_ss_28",
+      "path": "05_reports_pdf_and_workspace/04_state_portal_and_legal_card__ec_check_confirm__dark_md.png",
+      "screen": "StatePortalAndLegalCard",
+      "persona": "NRI Buyer",
+      "overlay_headline": "Jump straight to official state .gov.in land",
+      "caption_hook": "Jump straight to official state .gov.in land portals or request a 30-year EC lawyer check.",
+      "key_visuals": [
+        "Official state portal card (e.g., Bhoomi / Kaveri / MahaBhulekh)",
+        "Direct external .gov.in verification link",
+        "Optional \u20b94,999 30-Year EC & Title Lawyer Check request trigger"
+      ]
+    },
+    {
+      "id": "nz_ss_29",
+      "path": "05_reports_pdf_and_workspace/05_official_5map_pdf__a4_page1_seal_and_layers__light_md.png",
+      "screen": "Official 5-Map A4 PDF Output",
+      "persona": "NRI Buyer",
+      "overlay_headline": "Export an official A4 5-Map visual PDF",
+      "caption_hook": "Export an official A4 5-Map visual PDF with live satellite plates, scores, and numbered sources.",
+      "key_visuals": [
+        "Dark-gold NAYE ZAMEENDAR A4 letterhead + OFFICIAL ISSUED BUYER-SIDE VERIFIED stamp",
+        "2019 Baseline vs Live Satellite visual evidence spread",
+        "Numbered verifiable source links [1]-[14] and disclaimer block"
+      ]
+    },
+    {
+      "id": "nz_ss_30",
+      "path": "05_reports_pdf_and_workspace/06_print_report_view__media_print_layout__light_md.png",
+      "screen": "MemberApp Report Print Preview",
+      "persona": "Member",
+      "overlay_headline": "Print-ready light CSS strips navigation chrome for",
+      "caption_hook": "Print-ready light CSS strips navigation chrome for family or lawyer paper meetings.",
+      "key_visuals": [
+        "White #FFFFFF background with #1C1917 text",
+        "Hidden top bar, bottom tabs, and action buttons (.no-print)",
+        "Full-width printable report body"
+      ]
+    },
+    {
+      "id": "nz_ss_31",
+      "path": "05_reports_pdf_and_workspace/07_google_workspace_hub__docs_sheets_gmail_confirm__dark_md.png",
+      "screen": "WorkspaceHubPanel + WorkspaceConfirmModal",
+      "persona": "Member",
+      "overlay_headline": "Save reports to Google Drive/Docs, sync Sheets,",
+      "caption_hook": "Save reports to Google Drive/Docs, sync Sheets, or email your CA\u2014always with confirmation first.",
+      "key_visuals": [
+        "Google Drive Folder, Google Docs, Google Sheets Sync, and Gmail Compose cards",
+        "Explicit WorkspaceConfirmModal listing affected doc/recipient",
+        "Cancel and Confirm action buttons"
+      ]
+    },
+    {
+      "id": "nz_ss_32",
+      "path": "06_admin_operations_and_growth/01_admin_requests__kanban_and_overdue_48h__dark_md.png",
+      "screen": "AdminConsole Requests Pipeline",
+      "persona": "Admin",
+      "overlay_headline": "Triage incoming access requests by stage, overdue",
+      "caption_hook": "Triage incoming access requests by stage, overdue SLA alerts, and calibrated AI readiness.",
+      "key_visuals": [
+        "Kanban / Table view switch",
+        "48h overdue amber badge on uncontacted New requests",
+        "Demo applicant cards (fictional names) with AI readiness score"
+      ]
+    },
+    {
+      "id": "nz_ss_33",
+      "path": "06_admin_operations_and_growth/02_admin_request_sheet__approve_member_invite__dark_md.png",
+      "screen": "AdminConsole Approve & Create Member Modal",
+      "persona": "Admin",
+      "overlay_headline": "Activate verified Google member invites in one",
+      "caption_hook": "Activate verified Google member invites in one click with preset credit wallets and spot allocation.",
+      "key_visuals": [
+        "Standard 10 Credits vs 1-Credit Demo Trial toggle cards",
+        "Approved Membership Plan & Regional Spot Group selectors",
+        "Start Date and Renewal Date inputs + Create Approved Invite button"
+      ]
+    },
+    {
+      "id": "nz_ss_34",
+      "path": "06_admin_operations_and_growth/03_admin_members__crm_wallet_and_credit_adjust__dark_md.png",
+      "screen": "AdminConsole Members CRM",
+      "persona": "Admin",
+      "overlay_headline": "Manage active member plans, grant bonus referral",
+      "caption_hook": "Manage active member plans, grant bonus referral credits, and extend renewals with audit logging.",
+      "key_visuals": [
+        "Member CRM rows / mobile stacked cards",
+        "+5, +10, Reset 10 credit adjustment buttons",
+        "Status toggle (Active / Paused) and +1 Yr Extend controls"
+      ]
+    },
+    {
+      "id": "nz_ss_35",
+      "path": "06_admin_operations_and_growth/04_admin_growth_playbook__90day_command_center__dark_md.png",
+      "screen": "GrowthSalesPlaybook",
+      "persona": "Admin",
+      "overlay_headline": "Track founding revenue pacing, 5 acquisition channels,",
+      "caption_hook": "Track founding revenue pacing, 5 acquisition channels, daily outreach logs, and API unit costs.",
+      "key_visuals": [
+        "Sub-tabs: Overview, 13-Week Plan, Daily Tracker & Burn, Scripts & Objections",
+        "Live Firestore revenue & member progress bars",
+        "Channel allocation breakdown table"
+      ]
+    },
+    {
+      "id": "nz_ss_36",
+      "path": "06_admin_operations_and_growth/05_admin_research_vault__stored_ai_reports__dark_md.png",
+      "screen": "AdminConsole AI Research Vault",
+      "persona": "Admin",
+      "overlay_headline": "Inspect cached hyper-local 5-map AI reports stored",
+      "caption_hook": "Inspect cached hyper-local 5-map AI reports stored across member research runs.",
+      "key_visuals": [
+        "Stored report list with clarity scores and location tags",
+        "Slide-over MobileBottomSheet previewing markdown and Google Workspace export buttons",
+        "Verified links footer"
+      ]
+    },
+    {
+      "id": "nz_ss_37",
+      "path": "06_admin_operations_and_growth/06_admin_desk_settings__whatsapp_hours_config__dark_md.png",
+      "screen": "AdminConsole Go-Live Desk Settings",
+      "persona": "Admin",
+      "overlay_headline": "Update WhatsApp desk, office hours, and response",
+      "caption_hook": "Update WhatsApp desk, office hours, and response promises once\u2014synced live across every screen.",
+      "key_visuals": [
+        "Go-Live Desk Settings form inputs",
+        "Save Go-Live Desk Settings button",
+        "Live sync indicator to PublicLanding and MemberApp"
+      ]
+    },
+    {
+      "id": "nz_ss_38",
+      "path": "07_plans_errors_and_responsive/01_member_account_tab__plan_wallet_and_prefs__dark_md.png",
+      "screen": "MemberApp My Plan & Preferences",
+      "persona": "Member",
+      "overlay_headline": "View your active plan, credit balance, renewal",
+      "caption_hook": "View your active plan, credit balance, renewal date, and pre-fill your default buying profile.",
+      "key_visuals": [
+        "Active Plan Card with credits remaining, saved reports count, and renewal date",
+        "Request 10-Credit Top-Up & WhatsApp Advisory Desk buttons",
+        "PWAInstallButton row and Default Buying Preferences form"
+      ]
+    },
+    {
+      "id": "nz_ss_39",
+      "path": "07_plans_errors_and_responsive/02_credit_wallet_sheet__zero_credits_topup__dark_md.png",
+      "screen": "MemberApp Credit Wallet / Zero-Credit Sheet",
+      "persona": "Member",
+      "overlay_headline": "Zero credits never locks out saved reports",
+      "caption_hook": "Zero credits never locks out saved reports or AI chat\u2014request a 10-credit block anytime.",
+      "key_visuals": [
+        "0 Credits Remaining clear message",
+        "Reassurance that Google Maps, AI Advisor chat, and Saved Reports stay free",
+        "Request 10-Credit Top-Up button"
+      ]
+    },
+    {
+      "id": "nz_ss_40",
+      "path": "07_plans_errors_and_responsive/03_error_boundary__unexpected_runtime_fallback__dark_md.png",
+      "screen": "ErrorBoundary",
+      "persona": "All",
+      "overlay_headline": "Branded recovery screen ensures no blank white",
+      "caption_hook": "Branded recovery screen ensures no blank white crash page if a client view throws.",
+      "key_visuals": [
+        "Centered obsidian card on #0B0D10 background",
+        "Calm recovery message and Reload Workspace button",
+        "No raw stack trace exposed to user"
+      ]
+    },
+    {
+      "id": "nz_ss_41",
+      "path": "07_plans_errors_and_responsive/04_member_discover__mobile_portrait_bottom_nav__dark_lg.png",
+      "screen": "MemberApp Mobile Viewport (1080x2400)",
+      "persona": "Member",
+      "overlay_headline": "Built for one-hand thumb use on mobile",
+      "caption_hook": "Built for one-hand thumb use on mobile with 48px touch targets and a native bottom tab bar.",
+      "key_visuals": [
+        "Slim 56px top safe-area header with Credits badge",
+        "Mobile-stacked Step 1 card above Google Map",
+        "Fixed bottom MobileBottomNav with active indicator and Reports count badge"
+      ]
+    },
+    {
+      "id": "nz_ss_42",
+      "path": "07_plans_errors_and_responsive/05_public_landing__large_text_accessibility__dark_xl.png",
+      "screen": "PublicLanding Large-Text Accessibility",
+      "persona": "Visitor",
+      "overlay_headline": "Readable pricing cards and FAQs tested at",
+      "caption_hook": "Readable pricing cards and FAQs tested at extra-large text scaling without clipped buttons.",
+      "key_visuals": [
+        "4-tier pricing cards stacked cleanly at xl scale",
+        "Wrapping text inside buttons and badges with zero truncation",
+        "Clear focus outlines on interactive controls"
+      ]
+    },
+    {
+      "id": "nz_ss_43",
+      "path": "07_plans_errors_and_responsive/06_member_discover__high_contrast_planned_ref__hc_md.png",
+      "screen": "MemberApp High-Contrast Reference (Planned / OS Forced-Colors)",
+      "persona": "Member",
+      "overlay_headline": "High-contrast border and focus visibility reference for",
+      "caption_hook": "High-contrast border and focus visibility reference for accessibility QA.",
+      "key_visuals": [
+        "High-contrast button borders and sharp input outlines",
+        "Zero low-contrast muted text failures",
+        "Distinct active tab indicator"
+      ]
+    }
+  ]
+}

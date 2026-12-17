@@ -1,0 +1,35 @@
+{
+  "asset_id": "asset_video_03",
+  "aspect_ratio": "9:16",
+  "total_duration_sec": 22,
+  "beats": [
+    {
+      "beat_index": 1,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/02_member_map__satellite_hybrid_active__dark_md.png",
+      "on_screen_text": "Dry in May. Flooded in October.",
+      "voiceover": "A plot looks flat in May... then floods every October monsoon."
+    },
+    {
+      "beat_index": 2,
+      "duration_sec": 6,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/03_member_map__height_terrain_view__dark_md.png",
+      "on_screen_text": "Switch to live Height terrain view",
+      "voiceover": "Switch to live Height mode... check ground slope before you shortlist."
+    },
+    {
+      "beat_index": 3,
+      "duration_sec": 6,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/03_five_map_stack__layer_04_terrain__dark_md.png",
+      "on_screen_text": "5-Map Stack covers 28 States & 8 UTs",
+      "voiceover": "Every report checks five map layers... across all twenty-eight states."
+    },
+    {
+      "beat_index": 4,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/07_confirm_credit_sheet__explicit_1_credit_prompt__dark_md.png",
+      "on_screen_text": "Browse maps free. Confirm 1 credit only when ready.",
+      "voiceover": "Map browsing's always free... you only spend one credit when you confirm."
+    }
+  ]
+}

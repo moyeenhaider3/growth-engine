@@ -1,0 +1,46 @@
+{
+  "product_slug": "naye-zameendar",
+  "mined_at": "2026-12-17",
+  "source": "apify/web-search (Google Play, Reddit r/indianrealestate, r/Chennai, r/hyderabad, Trustpilot, Legiscore)",
+  "competitors": [
+    {
+      "name": "99acres",
+      "package_id": "com.nnacres.app",
+      "trustpilot_rating": "1.2 (148 reviews)",
+      "pain_points": [
+        "Severe spam calls and WhatsApp floods immediately after phone number registration (e.g., Reddit r/Chennai reports 78 calls and 40 WhatsApp messages within 48 hours).",
+        "Duplicate and fake listings using stock photos and the same mobile number under multiple seller names.",
+        "Zero buyer-side land due diligence: no multi-year satellite history, no terrain elevation/flood check, no state .gov.in portal links."
+      ],
+      "naye_zameendar_advantage": "DPDP Act 2026 compliant access request (separate, unticked consents), zero broker lead-sharing, and 5-Map satellite + elevation + .gov.in verification."
+    },
+    {
+      "name": "MagicBricks",
+      "package_id": "com.timesgroup.magicbricks",
+      "pain_points": [
+        "Paid subscription bait-and-switch complaints: 'exclusive' listings disappearing after payment and paid packages yielding irrelevant leads.",
+        "Broker-dominated marketplace where buyer leads are resold to multiple competing brokers.",
+        "No hyper-local ~2.5 km geo-grid analysis or structured legal/EC verification workflow."
+      ],
+      "naye_zameendar_advantage": "100% buyer-side with zero broker commissions and zero plot listings; explicit 1-credit confirmation gate and 0 credits to re-open reports forever."
+    },
+    {
+      "name": "NoBroker & Housing.com",
+      "package_ids": ["com.nobroker.app", "com.locon.housing"],
+      "pain_points": [
+        "Housing.com Google Play review explicitly cites: 'Invitation to spam calls: The moment you subscribe to a plan...'",
+        "Users report brokers still dominate 'NoBroker' listings and trigger 20+ daily calls after shortlisting.",
+        "Built for urban apartments and rentals rather than pan-India land/plot discovery or NRI remote verification."
+      ],
+      "naye_zameendar_advantage": "Covers all 28 States & 8 UTs with 2019-vs-2026 satellite comparison, live Height terrain view, A4 5-Map PDF export, and 60s audio briefings for NRIs and families."
+    },
+    {
+      "name": "NRI Land Due Diligence Gap (Market-Wide)",
+      "pain_points": [
+        "Legiscore reports Rs.25,000 Cr lost to NRI property fraud annually in India.",
+        "Overseas buyers struggle to verify physical growth vs. highway rumours, monsoon flood traps, 30-year Encumbrance Certificates (EC), and fragmented state .gov.in portals."
+      ],
+      "naye_zameendar_advantage": "Official A4 5-Map PDF + 60s audio briefing for family/CA/lawyer review, 7-point legal checklist, direct .gov.in links (Bhoomi, Kaveri 2.0, MahaBhulekh, Dharani, Bhulekh), and optional ₹4,999 30-year EC lawyer check."
+    }
+  ]
+}

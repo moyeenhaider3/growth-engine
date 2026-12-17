@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "Naye Zameendar",
+    "primary_teal": "#C9A45C",
+    "accent_green": "#34D399",
+    "warm_amber": "#12151B",
+    "warm_bg": "#0B0D10"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "tag": "BUYER-SIDE CLUB",
+      "headline": "Research Indian Land Without Broker Spam",
+      "body": "Explore growth corridors across 28 States and 8 UTs with zero plot listings.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/01_hero_atlas__pin_selected__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 2,
+      "tag": "THE PROBLEM",
+      "headline": "78 Calls From One Portal Signup?",
+      "body": "Property portals often resell buyer numbers to dozens of competing brokers within 48 hours.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/06_request_access_form__validation_error__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 3,
+      "tag": "DPDP ACT 2026",
+      "headline": "Separate Consents, Unticked By Default",
+      "body": "Your contact and marketing permissions stay separate. Google Maps captures stay ephemeral, never cached.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/07_request_access_form__dpdp_confirmed__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 4,
+      "tag": "ZERO COMMISSIONS",
+      "headline": "Zero Plot Listings, Zero Seller Commissions",
+      "body": "Naye Zameendar is not a broker or RERA agent. We work strictly on the buyer's side.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/04_top_areas_atlas__filtered_under_1cr__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 5,
+      "tag": "INVITE-ONLY",
+      "headline": "Personal Onboarding Via Advisory Desk",
+      "body": "Every member request is reviewed manually by our Advisory Desk on WhatsApp and Admin invite.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/02_auth_and_invite_onboarding/01_invite_access_gate__pending_approval__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 6,
+      "tag": "WEB APP / PWA",
+      "headline": "Install On Phone, Research In Peace",
+      "body": "Add our web app to your iOS or Android home screen for calm, mobile-first land due diligence.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/08_pwa_install_sheet__ios_android_steps__dark_md.png",
+      "footer": "naye-zameendar.ai.studio"
+    }
+  ]
+}

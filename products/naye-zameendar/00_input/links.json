@@ -1,0 +1,35 @@
+{
+  "product_slug": "naye-zameendar",
+  "play_store_url": null,
+  "landing_page_url": "https://ais-pre-m6g66q7rn67zocxv24ofja-899128264529.asia-southeast1.run.app",
+  "website_url": "https://naye-zameendar.ai.studio/",
+  "primary_markets": [
+    "India",
+    "United Arab Emirates",
+    "United States",
+    "United Kingdom",
+    "Singapore"
+  ],
+  "brand_colors": {
+    "primary": "#C9A45C",
+    "secondary": "#12151B",
+    "accent": "#34D399",
+    "background": "#0B0D10"
+  },
+  "supporting_palette": {
+    "obsidian_elevated": "#101318",
+    "ivory_text": "#F6F2EA",
+    "muted_text": "#9BA3AF",
+    "gold_hover": "#B38D44",
+    "gold_soft": "#E0C17B",
+    "warning_amber": "#F59E0B",
+    "alert_red": "#F87171",
+    "trust_surface": "#0D261D",
+    "pdf_alabaster_canvas": "#FCF9F8",
+    "pdf_soft_stone": "#F6F3F2",
+    "pdf_champagne_border": "#EAE6DF",
+    "pdf_charcoal_ink": "#1C1917",
+    "pdf_gold_ink": "#997736",
+    "pdf_emerald_ink": "#15803D"
+  }
+}

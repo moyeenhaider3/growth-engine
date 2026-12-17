@@ -1,0 +1,35 @@
+{
+  "asset_id": "asset_video_01",
+  "aspect_ratio": "9:16",
+  "total_duration_sec": 22,
+  "beats": [
+    {
+      "beat_index": 1,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/06_request_access_form__validation_error__dark_md.png",
+      "on_screen_text": "78 spam calls after one plot search?",
+      "voiceover": "Check one plot online... and you'll get seventy-eight broker calls."
+    },
+    {
+      "beat_index": 2,
+      "duration_sec": 6,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/07_request_access_form__dpdp_confirmed__dark_md.png",
+      "on_screen_text": "DPDP 2026: Separate, unticked consents",
+      "voiceover": "With Naye Zameendar, consents stay unticked... we don't sell your number."
+    },
+    {
+      "beat_index": 3,
+      "duration_sec": 6,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/01_hero_atlas__pin_selected__dark_md.png",
+      "on_screen_text": "Zero plot listings. Zero broker commissions.",
+      "voiceover": "We're not a broker... we don't list plots or take commissions."
+    },
+    {
+      "beat_index": 4,
+      "duration_sec": 5,
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/02_auth_and_invite_onboarding/01_invite_access_gate__pending_approval__dark_md.png",
+      "on_screen_text": "Invite-only buyer research across India",
+      "voiceover": "It's buyer-side research across India... request access via our Advisory Desk."
+    }
+  ]
+}

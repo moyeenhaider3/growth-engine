@@ -1,0 +1,91 @@
+{
+  "product_slug": "naye-zameendar",
+  "personas": [
+    {
+      "id": "salaried_family_buyer",
+      "name": "Salaried Family Buyer",
+      "role": "Buyer & End-User",
+      "geography": "Tier-1 outskirts & Tier-2 hubs (Indore, Coimbatore, Mysuru, Jaipur)",
+      "budget_band": "Under ₹40L or ₹40L–₹1Cr",
+      "goals": [
+        "Buy a clean, safe plot for family security or future home without getting trapped in stalled layouts",
+        "Check flood risk and real infrastructure growth before speaking to local brokers"
+      ],
+      "anxieties": [
+        "Broker bias and hidden seller commissions",
+        "Monsoon flood and low-lying drainage traps",
+        "Complex legal jargon and losing life savings to disputed titles"
+      ],
+      "key_features": [
+        "2019-vs-2026 satellite slider",
+        "Live Height terrain view",
+        "7-point legal checklist & state .gov.in portal links",
+        "Free AI Land Advisor chat"
+      ]
+    },
+    {
+      "id": "business_owner_land_banker",
+      "name": "Business Owner & Land Banker",
+      "role": "Buyer & End-User",
+      "geography": "Multi-state India (28 States & 8 UTs)",
+      "budget_band": "₹1Cr–₹2.5Cr or ₹2.5Cr+",
+      "horizon": "3–5 or 5–8 Years",
+      "goals": [
+        "Separate real highway/job-hub growth corridors from speculative broker hype",
+        "Compare multiple ~2.5 km geo-grids rapidly and archive permanent reports"
+      ],
+      "anxieties": [
+        "Highway hype vs. actual on-ground development",
+        "Wasting time on fragmented site visits without structured pre-screening",
+        "Losing track of evaluated parcels across states"
+      ],
+      "key_features": [
+        "Hyper-local ~2.5 km geo-grid 5-Map reports",
+        "0 credits to re-open unlocked reports forever",
+        "Official A4 5-Map PDF export",
+        "Google Workspace Hub (Drive/Docs/Sheets)"
+      ]
+    },
+    {
+      "id": "overseas_nri_buyer",
+      "name": "Overseas NRI Buyer",
+      "role": "Buyer & End-User",
+      "geography": "UAE, United States, United Kingdom, Singapore",
+      "goals": [
+        "Evaluate Indian land opportunities remotely with verifiable satellite and elevation evidence",
+        "Share clear, audit-ready documentation with family, CAs, and local property lawyers"
+      ],
+      "anxieties": [
+        "Distance verification and relying blindly on relatives or agents",
+        "Title encumbrances and navigating state .gov.in land portals from abroad",
+        "Coordinating family/CA/lawyer alignment across time zones"
+      ],
+      "key_features": [
+        "Official A4 5-Map PDF & 60s audio briefing",
+        "Optional ₹4,999 30-year EC lawyer check (2 included in Private Concierge)",
+        "State .gov.in portal links (Bhoomi, Kaveri 2.0, MahaBhulekh, Dharani, Bhulekh)",
+        "Joint family/CA/lawyer calls & 2 extra family invite passes (Private Concierge)"
+      ]
+    },
+    {
+      "id": "advisory_desk_admin",
+      "name": "Advisory Desk / Admin",
+      "role": "Internal Operator",
+      "geography": "India HQ",
+      "goals": [
+        "Maintain <48h SLA on inbound access requests and onboard qualified members smoothly",
+        "Monitor credit wallets, regional demand, and API unit economics"
+      ],
+      "anxieties": [
+        ">48h lead SLA breaches",
+        "Manual invite provisioning friction",
+        "Uncontrolled API burn on unconfirmed map queries"
+      ],
+      "key_features": [
+        "Kanban Access Requests CRM with AI readiness scoring",
+        "1-click Member Invites & credit wallet management",
+        "Explicit 1-credit confirmation gate before report generation"
+      ]
+    }
+  ]
+}

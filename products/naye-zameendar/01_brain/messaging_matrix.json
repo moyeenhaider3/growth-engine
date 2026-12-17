@@ -1,0 +1,47 @@
+{
+  "product_slug": "naye-zameendar",
+  "angles": [
+    {
+      "id": "angle_01_buyer_side_independence",
+      "pain": "Broker bias, hidden commissions, and pushed inventory",
+      "promise": "Invite-only, buyer-side AI land discovery across 28 States & 8 UTs — zero broker commissions, zero plot listings",
+      "proof_screenshot": "01_public_landing_and_install/01_hero_atlas__pin_selected__dark_md.png",
+      "target_personas": ["salaried_family_buyer", "overseas_nri_buyer"]
+    },
+    {
+      "id": "angle_02_satellite_proof_2019_2026",
+      "pain": "Speculative highway rumours vs. real on-ground change",
+      "promise": "Compare 2019 vs. 2026 satellite history to spot real corridor growth before prices spike",
+      "proof_screenshot": "01_public_landing_and_install/02_satellite_slider__2019_vs_2026_split__dark_md.png",
+      "target_personas": ["business_owner_land_banker", "salaried_family_buyer"]
+    },
+    {
+      "id": "angle_03_flood_height_elevation",
+      "pain": "Monsoon flooding and low-lying drainage traps",
+      "promise": "Inspect live Google Map Height terrain elevation before shortlisting any ~2.5 km zone",
+      "proof_screenshot": "03_member_discover_and_maps/03_member_map__height_terrain_view__dark_md.png",
+      "target_personas": ["salaried_family_buyer", "overseas_nri_buyer"]
+    },
+    {
+      "id": "angle_04_transparent_credit_control",
+      "pain": "Opaque AI tools burning credits on accidental clicks",
+      "promise": "Free AI Land Advisor chat + voice dictation; explicit 1-credit prompt per 5-Map report, 0 credits to re-open forever",
+      "proof_screenshot": "03_member_discover_and_maps/07_confirm_credit_sheet__explicit_1_credit_prompt__dark_md.png",
+      "target_personas": ["business_owner_land_banker", "salaried_family_buyer"]
+    },
+    {
+      "id": "angle_05_nri_a4_pdf_audio",
+      "pain": "Distance verification and explaining land research to family/CA/lawyers",
+      "promise": "Export an Official A4 5-Map PDF and 60-second audio briefing ready for family, CA, and lawyer review",
+      "proof_screenshot": "05_reports_pdf_and_workspace/05_official_5map_pdf__a4_page1_seal_and_layers__light_md.png",
+      "target_personas": ["overseas_nri_buyer", "business_owner_land_banker"]
+    },
+    {
+      "id": "angle_06_legal_gov_in_ec_check",
+      "pain": "Fragmented state portals and hidden 30-year title encumbrances",
+      "promise": "7-point legal checklist, direct state .gov.in portal links, and optional ₹4,999 30-year EC lawyer check",
+      "proof_screenshot": "05_reports_pdf_and_workspace/04_state_portal_and_legal_card__ec_check_confirm__dark_md.png",
+      "target_personas": ["overseas_nri_buyer", "salaried_family_buyer"]
+    }
+  ]
+}

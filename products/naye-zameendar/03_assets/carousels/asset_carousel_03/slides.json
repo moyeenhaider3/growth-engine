@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "Naye Zameendar",
+    "primary_teal": "#C9A45C",
+    "accent_green": "#34D399",
+    "warm_amber": "#12151B",
+    "warm_bg": "#0B0D10"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "tag": "CREDIT CONTROL",
+      "headline": "Never Lose Credits To Accidental Clicks",
+      "body": "Browse maps and talk to our AI Advisor freely. Credits deduct only after your explicit tap.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/07_confirm_credit_sheet__explicit_1_credit_prompt__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 2,
+      "tag": "FREE AI ADVISOR",
+      "headline": "Chat With AI Advisor For Free",
+      "body": "Narrow down cities, budgets, and risk comfort in chat at zero credit cost.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/04_ai_advisor_and_voice/01_ai_advisor_chat__free_welcome_quick_replies__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 3,
+      "tag": "VOICE INPUT",
+      "headline": "Speak Goals In Indian English",
+      "body": "Dictate your preferred state, budget, and land purpose naturally into the advisor chat.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/04_ai_advisor_and_voice/02_ai_advisor_chat__voice_dictation_recording__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 4,
+      "tag": "FREE MAP VIEWS",
+      "headline": "Browse Live Maps At Zero Cost",
+      "body": "Switch between Satellite, Map, and Ground Height layers before generating a paid report.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/02_member_map__satellite_hybrid_active__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 5,
+      "tag": "EXPLICIT GATE",
+      "headline": "Pay 1 Credit Only When Confirmed",
+      "body": "A clear confirmation sheet lists what you get before deducting 1 credit for a ~2.5 km report.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/07_confirm_credit_sheet__explicit_1_credit_prompt__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 6,
+      "tag": "SAVED FOREVER",
+      "headline": "Re-Open Saved Reports For 0 Credits",
+      "body": "Every generated report stays in your library permanently. Never pay twice for the same area.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/06_find_land_wizard__step3_cached_free_open__dark_md.png",
+      "footer": "naye-zameendar.ai.studio"
+    }
+  ]
+}

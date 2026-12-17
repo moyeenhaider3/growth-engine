@@ -1,0 +1,57 @@
+{
+  "product_slug": "naye-zameendar",
+  "status": "pre_launch_draft",
+  "play_store_url": null,
+  "note": "Naye Zameendar is currently a Web/PWA app at https://naye-zameendar.ai.studio/ and is NOT yet live on Google Play. This is a pre-launch ASO metadata draft.",
+  "title": "Naye Zameendar: AI Land Check",
+  "title_char_count": 29,
+  "short_description": "Buyer-side AI land research in India. Satellite, flood & .gov.in checks.",
+  "short_description_char_count": 72,
+  "full_description": "Naye Zameendar is an invite-only, buyer-side AI land discovery club for India covering all 28 States and 8 Union Territories.\n\nBuilt for Indian families, business owners, and NRIs who want clear, grounded facts before speaking to a local broker or paying an advance.\n\nWHAT NAYE ZAMEENDAR DOES\n• Compare 2019 vs. 2026 Satellite Views: Inspect real on-ground construction and corridor growth side by side instead of relying on highway rumours.\n• Check Ground Height & Flood Risk: Switch between live Satellite, Map, and Height terrain views to spot low-lying drainage traps before shortlisting any area.\n• Hyper-Local ~2.5 km Geo-Grid 5-Map Reports: Generate structured 5-Map clarity reports with scoring bars, 60-second senior advisor audio briefings, and an Official A4 5-Map PDF export.\n• Free AI Land Advisor & Voice Dictation: Chat with the AI Land Advisor or use Indian English voice dictation to narrow cities, budgets, and holding horizons at zero credit cost.\n• Transparent Credit Control: Credits deduct only after your explicit tap on a 1-credit confirmation prompt. Once opened, every report stays in your library for 0 extra credits forever.\n• Legal Checklist & State .gov.in Portals: Follow a 7-point legal checklist with direct links to official state land portals (Bhoomi, Kaveri 2.0, MahaBhulekh, Dharani, Bhulekh) and an optional ₹4,999 30-year Encumbrance Certificate (EC) lawyer check.\n• Google Workspace Hub: Export reports to Google Drive, Docs, Sheets, or Gmail with explicit confirmation before every action.\n\nWHO IT IS FOR\n• Salaried Family Buyers researching outskirts and Tier-2 hubs safely.\n• Business Owners & Land Bankers screening ~2.5 km pockets across multiple states.\n• Overseas NRIs (UAE, US, UK, Singapore) who need audit-ready A4 PDFs and audio briefings to share with family, CAs, and local property lawyers.\n\nNO BROKER COMMISSIONS. NO PLOT LISTINGS.\nNaye Zameendar is not a broker or RERA-registered agent. We never list, sell, or broker individual plots, and we take zero seller or builder commissions. We never promise or guarantee land price appreciation or return multiples.\n\nIMPORTANT LEGAL & PRIVACY NOTICE\nNaye Zameendar provides buyer-side research intelligence and does not replace a licensed property advocate. Buyers must independently verify the 30-year Encumbrance Certificate (EC), parent-deed chain, NA/CLU conversion, DTCP/RERA sanction, physical survey demarcation, and official state .gov.in portals before any transaction.\n\nBuilt with DPDP Act 2026 consent separation. Google Maps static captures are ephemeral and are never cached to disk or Firestore.\n\nMembership onboarding is handled by our Advisory Desk via WhatsApp and personal invite.",
+  "full_description_char_count": 2610,
+  "primary_keywords": [
+    "land discovery India",
+    "plot due diligence India",
+    "NRI land check India",
+    "satellite land history India",
+    "flood risk map plot India",
+    "encumbrance certificate check"
+  ],
+  "ordered_screenshots": [
+    {
+      "order": 1,
+      "screenshot_id": "nz_ss_01",
+      "screenshot_path": "01_public_landing_and_install/01_hero_atlas__pin_selected__dark_md.png",
+      "callout_headline": "Spot emerging land growth areas across India",
+      "callout_subtext": "Buyer-side AI land discovery across 28 States & 8 UTs — zero broker commissions."
+    },
+    {
+      "order": 2,
+      "screenshot_id": "nz_ss_02",
+      "screenshot_path": "01_public_landing_and_install/02_satellite_slider__2019_vs_2026_split__dark_md.png",
+      "callout_headline": "Compare 2019 vs. 2026 satellite views",
+      "callout_subtext": "Verify real on-ground construction before trusting highway rumours."
+    },
+    {
+      "order": 3,
+      "screenshot_id": "nz_ss_15",
+      "screenshot_path": "03_member_discover_and_maps/03_member_map__height_terrain_view__dark_md.png",
+      "callout_headline": "Inspect ground height and terrain slope",
+      "callout_subtext": "Spot low-lying flood and drainage risks before shortlisting a ~2.5 km pocket."
+    },
+    {
+      "order": 4,
+      "screenshot_id": "nz_ss_19",
+      "screenshot_path": "03_member_discover_and_maps/07_confirm_credit_sheet__explicit_1_credit_prompt__dark_md.png",
+      "callout_headline": "Explicit 1-credit control, 0 to re-open",
+      "callout_subtext": "AI Advisor chat is free; credits deduct only when you confirm a 5-Map report."
+    },
+    {
+      "order": 5,
+      "screenshot_id": "nz_ss_29",
+      "screenshot_path": "05_reports_pdf_and_workspace/05_official_5map_pdf__a4_page1_seal_and_layers__light_md.png",
+      "callout_headline": "Export Official A4 5-Map PDFs & legal checks",
+      "callout_subtext": "Share audit-ready reports, .gov.in portal links, and 30-year EC checks with your lawyer."
+    }
+  ]
+}

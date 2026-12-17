@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "Naye Zameendar",
+    "primary_teal": "#C9A45C",
+    "accent_green": "#34D399",
+    "warm_amber": "#12151B",
+    "warm_bg": "#0B0D10"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "tag": "BUYER CHECKLIST",
+      "headline": "5 Checks Before Paying Token Advance",
+      "body": "Highway brochures sound convincing. Verify these five ground facts before handing over a rupee.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/03_five_map_stack__layer_04_terrain__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 2,
+      "tag": "CHECK 01",
+      "headline": "Compare 2019 vs 2026 Satellite",
+      "body": "Look at multi-year imagery side by side to see real road and building progress.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/02_satellite_slider__2019_vs_2026_split__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 3,
+      "tag": "CHECK 02",
+      "headline": "Check Ground Height And Drainage",
+      "body": "Dry summer plots can flood in October. Inspect live terrain elevation before shortlisting.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/03_member_map__height_terrain_view__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 4,
+      "tag": "CHECK 03",
+      "headline": "Focus On One ~2.5 km Pocket",
+      "body": "Narrow down to your budget, holding horizon, and exact ~2.5 km neighbourhood grid.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/03_member_discover_and_maps/05_find_land_wizard__step2_budget_and_2km_focus__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 5,
+      "tag": "CHECK 04",
+      "headline": "Verify .gov.in And 30-Year EC",
+      "body": "Check Bhoomi, Kaveri 2.0, MahaBhulekh, Dharani, or Bhulekh, plus an advocate's 30-year EC review.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/05_reports_pdf_and_workspace/04_state_portal_and_legal_card__ec_check_confirm__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 6,
+      "tag": "SAMPLE REPORT",
+      "headline": "Inspect Sample PDF Before Joining",
+      "body": "View the Bengaluru North 5-Map PDF and 10x Mistake Calculator. Always verify title with a local advocate.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/05_sample_report_and_calculator__bengaluru_north__dark_md.png",
+      "footer": "naye-zameendar.ai.studio"
+    }
+  ]
+}

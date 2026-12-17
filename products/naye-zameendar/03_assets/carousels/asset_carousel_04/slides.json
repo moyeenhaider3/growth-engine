@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "Naye Zameendar",
+    "primary_teal": "#C9A45C",
+    "accent_green": "#34D399",
+    "warm_amber": "#12151B",
+    "warm_bg": "#0B0D10"
+  },
+  "slides": [
+    {
+      "index": 1,
+      "tag": "NRI DUE DILIGENCE",
+      "headline": "Verify Indian Land From Anywhere",
+      "body": "Review growth corridors from the UAE, US, UK, or Singapore with structured, shareable evidence.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/05_reports_pdf_and_workspace/04_state_portal_and_legal_card__ec_check_confirm__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 2,
+      "tag": "A4 5-MAP PDF",
+      "headline": "Export Official A4 5-Map Visual PDF",
+      "body": "Download a print-ready A4 dossier with 2019-vs-2026 satellite plates, scores, and numbered sources.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/05_reports_pdf_and_workspace/05_official_5map_pdf__a4_page1_seal_and_layers__light_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 3,
+      "tag": "AUDIO BRIEFING",
+      "headline": "Listen To 60-Second Advisor Audio",
+      "body": "Hear a plain-English voice summary of the pocket's clarity scores and risk flags.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/04_ai_advisor_and_voice/04_ai_advisor_report__hyperlocal_result_audio_playing__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 4,
+      "tag": "STATE PORTALS",
+      "headline": "Direct Links To State .gov.in Portals",
+      "body": "Jump straight to Bhoomi, Kaveri 2.0, MahaBhulekh, Dharani, or Bhulekh for official records.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/05_reports_pdf_and_workspace/04_state_portal_and_legal_card__ec_check_confirm__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 5,
+      "tag": "FAMILY & CA SYNC",
+      "headline": "Share With Family, CA, Or Lawyer",
+      "body": "Export to Google Drive, Docs, Sheets, or Gmail — always after your explicit confirmation.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/05_reports_pdf_and_workspace/07_google_workspace_hub__docs_sheets_gmail_confirm__dark_md.png",
+      "footer": "Swipe ->"
+    },
+    {
+      "index": 6,
+      "tag": "LEGAL DISCLAIMER",
+      "headline": "Optional ₹4,999 30-Year EC Check",
+      "body": "Does not replace a licensed property advocate. Independently verify 30-yr EC, parent deeds, NA/CLU, DTCP/RERA & survey.",
+      "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/05_reports_pdf_and_workspace/03_unlocked_report_sheet__5map_scores_and_checklist__dark_md.png",
+      "footer": "naye-zameendar.ai.studio"
+    }
+  ]
+}
