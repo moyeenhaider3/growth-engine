@@ -75,6 +75,7 @@ growth-engine/
 │   │   ├── paid-marketing/            # Opt-in Meta & Google Ads extension workflow
 │   │   ├── agency-growth-hacker/      # Workspace Growth Hacker skill (overrides global skill)
 │   │   ├── chatterbox-voiceover/      # Local MIT-licensed human-toned Reel TTS
+│   │   ├── reel-renderer/             # 9:16 Reel renderer (auto-tighten, xfade, music, SFX)
 │   │   └── ...                        # Marketing, ASO, carousel rendering, Postiz, ads skills
 │   └── mcp_config.example.json        # Sanitized MCP configuration template
 ├── products/
@@ -122,3 +123,27 @@ This activates the opt-in `paid-marketing` extension (`paid-ads-strategist` -> o
 
 ### Step 4 (Optional, On-Demand): Growth Experimentation (`marketing-growth-hacker`)
 Ask `marketing-growth-hacker` to model your AARRR funnel, find the constraint stage, build an ICE-scored experiment backlog, or generate pre-registered Experiment Cards (`02_strategy/growth_experiments.md`). The `agency-growth-hacker` skill is tracked directly in `.agents/skills/agency-growth-hacker/` inside this repository (independent of the `tools/agency-agents` submodule).
+
+## 4. Prompt Playbook: How to Start Each Action
+
+Use these copy-paste prompts in Antigravity depending on what you want to run—from a full 14-day launch down to a single day or single asset:
+
+| Goal | What to Prompt | What Runs |
+| :--- | :--- | :--- |
+| **Full product launch (14-day pipeline)** | *"Run `launch-product-pipeline` for `<slug>`."* | `product-ingestor` → `aso-geo-strategist` → `creative-producer` → `compliance-auditor` → Review Artifact |
+| **Ingest product only (build `01_brain/`)** | *"Run `product-ingestor` for `<slug>` from `00_input/`."* | Reads `README.md`, `links.json`, and `screenshots/` → writes `01_brain/` |
+| **Strategy & 14-day plan only** | *"Run `aso-geo-strategist` for `<slug>` using `01_brain/`."* | Writes `02_strategy/play_store_aso.json`, `geo_landing_brief.md`, `sprint_14d.json` |
+| **1 day of content creation** | *"Create Day `<N>` content for `<slug>` (only Day `<N>` items from `02_strategy/sprint_14d.json`, or 1 carousel + 1 Reel + 1 post if no sprint exists yet), audit it, and log to `Content_Queue`."* | `creative-producer` → `compliance-auditor` → Review Artifact (scoped to 1 day) |
+| **Single 9:16 Reel only** | *"Create 1 Reel for `<slug>` about `<topic>` using `chatterbox-voiceover` (`auto_tighten`) and `reel-renderer`."* | Writes `*_storyboard.json`, synthesizes `-16 LUFS` voiceover, renders `*.mp4` with transitions, music, and SFX |
+| **Single 6-slide carousel only** | *"Create 1 6-slide carousel for `<slug>` about `<topic>` using `carousel-renderer`."* | Writes `slides.json` and renders `slide_1..6.png` |
+| **Re-render an existing Reel** | *"Regenerate `<asset_id>` for `<slug>` with `auto_tighten` voiceover and `reel-renderer`."* | Runs `generate_voiceover.py --timing-mode auto_tighten --update-storyboard` → `render_reel.py` |
+| **Compliance audit only** | *"Run `compliance-auditor` on all `PENDING` rows in `GrowthEngine_Master_Ledger` for `<slug>`."* | Audits `Content_Queue` / `Paid_Ads_Queue` against product truth & compliance rules |
+| **Schedule approved posts** | *"Run `distribution-ops` to schedule all `APPROVED` + `PASS` rows for `<slug>` via Postiz."* | Uploads media and schedules approved rows in Postiz |
+| **Community & analytics mining** | *"Run `analytics-miner` for `<slug>` to extract winning hooks and caregiver/buyer pain points."* | Updates `01_brain/winning_hooks.json` and `04_reports/` |
+| **Paid ads (opt-in only)** | *"Start Meta and Google Ads for `<slug>`."* | `paid-ads-strategist` → optional `creative-producer` → `compliance-auditor` |
+| **Funnel & growth experiments** | *"Ask `marketing-growth-hacker` to model the AARRR funnel and build an ICE experiment backlog for `<slug>`."* | Writes `02_strategy/growth_experiments.md` |
+
+### Typical Daily Workflow (1-Day Content Loop)
+1. **Generate 1 day:** *"Create Day 3 content for `<slug>` from `02_strategy/sprint_14d.json`, audit with `compliance-auditor`, and log to `Content_Queue`."*
+2. **Review:** Open the Review Artifact / `GrowthEngine_Master_Ledger` and change `approval_status` from `DRAFT` to `APPROVED` on the rows you want to publish.
+3. **Publish:** *"Run `distribution-ops` for `<slug>` to schedule `APPROVED` rows via Postiz."*
