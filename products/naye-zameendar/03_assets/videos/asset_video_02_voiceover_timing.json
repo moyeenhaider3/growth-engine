@@ -1,0 +1,40 @@
+{
+  "asset_id": "asset_video_02",
+  "timing_mode": "auto_tighten",
+  "sample_rate": 24000,
+  "total_duration_sec": 15.25,
+  "beats": [
+    {
+      "beat_index": 1,
+      "spoken_sec": 4.03,
+      "duration_sec": 4.28,
+      "wav_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/03_assets/videos/asset_video_02_voiceover_beats/beat_01.wav",
+      "start_sec": 0.0,
+      "end_sec": 4.28
+    },
+    {
+      "beat_index": 2,
+      "spoken_sec": 4.089,
+      "duration_sec": 4.34,
+      "wav_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/03_assets/videos/asset_video_02_voiceover_beats/beat_02.wav",
+      "start_sec": 4.0,
+      "end_sec": 8.34
+    },
+    {
+      "beat_index": 3,
+      "spoken_sec": 3.42,
+      "duration_sec": 3.67,
+      "wav_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/03_assets/videos/asset_video_02_voiceover_beats/beat_03.wav",
+      "start_sec": 7.99,
+      "end_sec": 11.66
+    },
+    {
+      "beat_index": 4,
+      "spoken_sec": 3.49,
+      "duration_sec": 3.94,
+      "wav_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/03_assets/videos/asset_video_02_voiceover_beats/beat_04.wav",
+      "start_sec": 11.31,
+      "end_sec": 15.25
+    }
+  ]
+}

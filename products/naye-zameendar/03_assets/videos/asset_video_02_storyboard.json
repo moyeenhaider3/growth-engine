@@ -1,35 +1,96 @@
 {
   "asset_id": "asset_video_02",
   "aspect_ratio": "9:16",
-  "total_duration_sec": 22,
+  "timing_mode": "auto_tighten",
+  "total_duration_sec": 15.25,
+  "brand": {
+    "name": "Naye Zameendar",
+    "badge": "NAYE ZAMEENDAR",
+    "url": "naye-zameendar.ai.studio",
+    "tagline": "Buyer-Side Club"
+  },
+  "audio": {
+    "music_preset": "ambient_pulse",
+    "music_volume_db": -20,
+    "ducking": true,
+    "target_lufs": -16
+  },
+  "default_transition": {
+    "type": "smoothleft",
+    "duration_sec": 0.35
+  },
   "beats": [
     {
       "beat_index": 1,
-      "duration_sec": 5,
+      "duration_sec": 4.28,
+      "pad_after_sec": 0.25,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/02_satellite_slider__2019_vs_2026_split__dark_md.png",
-      "on_screen_text": "Highway rumour vs. 2019–2026 satellite proof",
-      "voiceover": "Brochures promise future highways... satellite history shows what's actually built."
+      "on_screen_text": "Highway rumour vs. 2019\u20132026 satellite proof",
+      "voiceover": "Brochures promise future highways... satellite history shows what's actually built.",
+      "motion": "ken_burns_in",
+      "sfx": {
+        "cue": "tension_hit",
+        "offset_sec": 0.0,
+        "volume_db": -11
+      },
+      "actual_voiceover_sec": 4.03
     },
     {
       "beat_index": 2,
-      "duration_sec": 6,
+      "duration_sec": 4.34,
+      "pad_after_sec": 0.25,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/02_satellite_slider__2019_vs_2026_split__dark_md.png",
       "on_screen_text": "Drag 2019 vs. 2026 side by side",
-      "voiceover": "Slide twenty-nineteen against twenty-twenty-six... spot real roads and rooftops."
+      "voiceover": "Slide twenty-nineteen against twenty-twenty-six... spot real roads and rooftops.",
+      "motion": "ken_burns_out",
+      "transition_in": {
+        "type": "fade",
+        "duration_sec": 0.28
+      },
+      "sfx": {
+        "cue": "pop",
+        "offset_sec": 0.0,
+        "volume_db": -14
+      },
+      "actual_voiceover_sec": 4.09
     },
     {
       "beat_index": 3,
-      "duration_sec": 6,
+      "duration_sec": 3.67,
+      "pad_after_sec": 0.25,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/04_top_areas_atlas__filtered_under_1cr__dark_md.png",
       "on_screen_text": "19 vetted areas. Zero AI burn.",
-      "voiceover": "Compare nineteen growth areas by budget... no hype, no return guarantees."
+      "voiceover": "Compare nineteen growth areas by budget... no hype, no return guarantees.",
+      "motion": "ken_burns_in",
+      "transition_in": {
+        "type": "smoothleft",
+        "duration_sec": 0.35
+      },
+      "sfx": {
+        "cue": "whoosh",
+        "offset_sec": -0.1,
+        "volume_db": -13
+      },
+      "actual_voiceover_sec": 3.42
     },
     {
       "beat_index": 4,
-      "duration_sec": 5,
+      "duration_sec": 3.94,
+      "pad_after_sec": 0.45,
       "screenshot_path": "/Users/apple/projects/learning-project/growth-engine/products/naye-zameendar/00_input/screenshots/01_public_landing_and_install/05_sample_report_and_calculator__bengaluru_north__dark_md.png",
       "on_screen_text": "Test the slider free at naye-zameendar.ai.studio",
-      "voiceover": "Try the satellite slider free today... and inspect our Bengaluru North PDF."
+      "voiceover": "Try the satellite slider free today... and inspect our Bengaluru North PDF.",
+      "motion": "ken_burns_out",
+      "transition_in": {
+        "type": "smoothleft",
+        "duration_sec": 0.35
+      },
+      "sfx": {
+        "cue": "chime",
+        "offset_sec": 0.0,
+        "volume_db": -12
+      },
+      "actual_voiceover_sec": 3.49
     }
   ]
 }
